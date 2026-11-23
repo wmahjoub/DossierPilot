@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DossierPilot</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var p = location.pathname.toLowerCase();
+  var target = "/";
+  if (p.indexOf("/fr") === 0) target = "/fr.html";
+  else if (p.indexOf("/en") === 0) target = "/en.html";
+  location.replace(target + location.hash);
+})();
+</script>
+<style>body{margin:0;font-family:system-ui,sans-serif;color:#0D1B2A;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}a{color:#0B6E6E}</style>
+</head>
+<body>
+<p>Weiterleitung … <a href="/">DossierPilot</a> · <a href="/fr.html">Français</a> · <a href="/en.html">English</a></p>
+</body>
+</html>

@@ -162,13 +162,14 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 @media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.ex div{grid-template-columns:1fr;gap:2px}h1{font-size:34px!important}}
 @media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
 </style>
+<style>.dd{position:relative;display:inline-block}.dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}.dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.14);padding:8px;min-width:280px}.dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}.dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}.mnav{display:none}@media (max-width:760px){.mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 20px 14px}.mnav a{padding:7px 12px;border-radius:999px;background:#F0FAF9;color:#0B6E6E;text-decoration:none;font-size:14px;font-weight:600}}</style>
 </head>
 <body>
 <header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="/" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">KI-Agent für CMC-Dossiers (Modul 3)</span></a>
 <nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="/#agenten" style="color: #3B4B5B; text-decoration: none">Funktionen</a>
+<span class="dd"><a href="/#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
 <a href="/#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
 <a href="/#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
 <a href="/#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
@@ -176,6 +177,7 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 </nav>
 <span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/dossier-erstellung/" aria-current="page">DE</a><a href="/en/cmc-authoring/">EN</a><a href="/fr/redaction-cmc/">FR</a></span>
 </div>
+<div class="mnav" role="navigation" aria-label="Funktionen"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></div>
 </header>
 <main>
 <section style="background: #F7F9FB">

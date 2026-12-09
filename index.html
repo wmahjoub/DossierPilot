@@ -196,6 +196,7 @@ section > div, section{padding-left:20px!important;padding-right:20px!important}
 }
 html{scroll-behavior:smooth}
 </style>
+<style>.dd{position:relative;display:inline-block}.dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}.dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.14);padding:8px;min-width:280px}.dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}.dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}.mnav{display:none}@media (max-width:760px){.mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 20px 14px}.mnav a{padding:7px 12px;border-radius:999px;background:#F0FAF9;color:#0B6E6E;text-decoration:none;font-size:14px;font-weight:600}}</style>
 </head>
 <body>
 <div style="width: 100%; background: #FFFFFF">
@@ -207,7 +208,7 @@ html{scroll-behavior:smooth}
 </a>
 <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
 <a href="#entscheider" style="color: #3B4B5B; text-decoration: none">Nutzen</a>
-<a href="#agenten" style="color: #3B4B5B; text-decoration: none">Funktionen</a>
+<span class="dd"><a href="#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
 <a href="#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
 <a href="#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
 <a href="#zusammenarbeit" style="color: #3B4B5B; text-decoration: none">Zusammenarbeit</a>
@@ -219,6 +220,7 @@ html{scroll-behavior:smooth}
 <a href="en.html" style="padding: 4px 10px; border-radius: 6px; color: #3B4B5B; text-decoration: none; font-weight: 500; font-size: 14px">EN</a>
 </span>
 </div>
+<div class="mnav" role="navigation" aria-label="Funktionen"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></div>
 </header>
 
 <section id="top" style="background: #F7F9FB">

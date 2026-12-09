@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- ChatGPT Ads Pixel (OpenAI) – lädt nur nach Einwilligung -->
+<script>
+(function (w, d) {
+  var KEY = 'dp_consent_ads';
+  function getConsent() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadPixel() {
+    if (w.oaiq) return;
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(w, d, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+    w.oaiq('init', { pixelId: 'B79khsevnYnTwcWmMLzxji' });
+  }
+  w.dpConsent = {
+    get: getConsent,
+    set: function (v) {
+      try { w.localStorage.setItem(KEY, v); } catch (e) {}
+      if (v === 'granted') loadPixel();
+    }
+  };
+  /* Conversion: Klick auf "Demo vereinbaren" / "Pilotprojekt besprechen" (Microsoft Bookings) */
+  w.dpTrackLead = function () {
+    if (getConsent() === 'granted' && w.oaiq) {
+      w.oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
+    }
+  };
+  if (getConsent() === 'granted') loadPixel();
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="bookings.cloud.microsoft"]');
+    if (a) w.dpTrackLead();
+  }, true);
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rédaction CMC par IA – sections du Module 3 du CTD | DossierPilot</title>
+<meta name="description" content="Rédaction CMC par IA : projets de sections 3.2.S/3.2.P à partir de CoA, analyses de lots, rapports de stabilité et de validation, sur votre modèle Word.">
+<link rel="canonical" href="https://dossierpilot.ai/fr/redaction-cmc/">
+<link rel="alternate" hreflang="de" href="https://dossierpilot.ai/dossier-erstellung/">
+<link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/cmc-authoring/">
+<link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/redaction-cmc/">
+<link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/cmc-authoring/">
+<meta property="og:title" content="Rédaction CMC par IA – sections du Module 3 du CTD | DossierPilot">
+<meta property="og:description" content="Rédaction CMC par IA : projets de sections 3.2.S/3.2.P à partir de CoA, analyses de lots, rapports de stabilité et de validation, sur votre modèle Word.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dossierpilot.ai/fr/redaction-cmc/">
+<meta property="og:site_name" content="DossierPilot">
+<meta property="og:image" content="https://dossierpilot.ai/og-dossierpilot-fr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "DossierPilot",
+    "item": "https://dossierpilot.ai/fr.html"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Rédaction CMC",
+    "item": "https://dossierpilot.ai/fr/redaction-cmc/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "L’IA rédige-t-elle la section seule ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Non. DossierPilot fournit un projet avec une source pour chaque affirmation. Votre équipe vérifie, complète et valide – rien n’entre dans le dossier sans validation par un expert."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Notre propre modèle est-il utilisé ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Oui. Le projet est rédigé sur votre modèle Word, pour que la structure et le style correspondent au reste de votre dossier."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Que se passe-t-il si des informations manquent ou se contredisent ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "DossierPilot liste séparément les informations manquantes ou contradictoires pour que votre équipe puisse les clarifier de façon ciblée."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Où sont stockées nos données ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Exclusivement dans votre propre Microsoft 365, avec les services Azure dans une région de l’UE. L4C ne reçoit aucune donnée de dossier."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Est-ce compatible avec notre outil eCTD ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Oui. DossierPilot rédige les documents Word ; votre outil de publication eCTD – p. ex. Lorenz docuBridge, Extedo ou Veeva Vault Submissions – constitue la soumission comme d’habitude."
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/space-grotesk-latin-700-normal.woff2) format('woff2')}
+
+*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D1B2A;background:#FFFFFF}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif}
+summary{cursor:pointer}
+@media (max-width: 760px){
+h1{font-size:34px!important;line-height:1.15!important}
+h2{font-size:30px!important}
+header nav{display:none!important}
+section > div, section{padding-left:20px!important;padding-right:20px!important}
+}
+html{scroll-behavior:smooth}
+</style>
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+.card{background:#FFFFFF;border:1px solid #DCE3EA;border-radius:14px;padding:22px}
+.card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;font-size:15px;line-height:1.55;color:#3B4B5B}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700}
+.ex{margin-top:24px;background:#0D1B2A;border-radius:18px;padding:8px 32px;color:#FFFFFF}
+.ex div{display:grid;grid-template-columns:1fr 2fr;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.12);font-size:17px}
+.ex div:first-child{border-top:0}.ex b{color:#2EC4B6;font-family:'Space Grotesk',sans-serif;font-size:20px}
+.get{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:16.5px;color:#2A3A4A}.get li{display:flex;gap:12px}.get span{color:#0B6E6E;font-weight:700}
+details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+details{margin-top:12px}summary{font-weight:600;font-size:17px}details p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#3B4B5B}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.lang a{padding:4px 10px;border-radius:6px;color:#3B4B5B;text-decoration:none;font-weight:500;font-size:14px}.lang a[aria-current]{background:#0D1B2A;color:#FFFFFF;font-weight:600}
+@media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.ex div{grid-template-columns:1fr;gap:2px}h1{font-size:34px!important}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/fr.html" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">Agent IA pour les dossiers CMC (Module 3)</span></a>
+<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="/fr.html#agenten" style="color: #3B4B5B; text-decoration: none">Fonctions</a>
+<a href="/fr.html#ablauf" style="color: #3B4B5B; text-decoration: none">Fonctionnement</a>
+<a href="/fr.html#sicherheit" style="color: #3B4B5B; text-decoration: none">Sécurité</a>
+<a href="/fr.html#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Demander une démo</a>
+</nav>
+<span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/dossier-erstellung/">DE</a><a href="/en/cmc-authoring/">EN</a><a href="/fr/redaction-cmc/" aria-current="page">FR</a></span>
+</div>
+</header>
+<main>
+<section style="background: #F7F9FB">
+<div class="wrap" style="padding-top: 28px; padding-bottom: 56px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5A6B7B"><a href="/fr.html">DossierPilot</a> › Rédaction CMC</nav>
+<p style="margin: 28px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #0B6E6E">Rédaction du dossier · nouvelles sections 3.2.S et 3.2.P</p>
+<h1 style="margin: 12px 0 0; font-size: 48px; line-height: 1.1; letter-spacing: -1px; max-width: 920px">Rédaction CMC par IA : de nouvelles sections du Module 3 à partir de vos données sources</h1>
+<p style="margin: 20px 0 0; font-size: 19px; line-height: 1.6; color: #3B4B5B; max-width: 800px">DossierPilot rédige des projets de nouvelles sections 3.2.S et 3.2.P à partir des certificats d’analyse, analyses de lots, rapports de stabilité et de validation – directement sur votre modèle Word, avec une source pour chaque affirmation.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="background: #2EC4B6; color: #0D1B2A">Discuter d’une section pilote</a>
+<a class="btn" href="#ablauf" style="background: #FFFFFF; border: 1px solid #C9D3DD; color: #0D1B2A; font-weight: 600">Comment se déroule la rédaction</a>
+</div>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 16px 56px"><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">4 min</b><span style="font-size:14px;color:#4A5A6A">pour le projet de 3.2.P.3.5</span></p><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">~1 jour</b><span style="font-size:14px;color:#4A5A6A">de vérification au lieu de 5 jours-homme</span></p><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">~80 %</b><span style="font-size:14px;color:#4A5A6A">d’effort en moins</span></p></div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 64px; padding-bottom: 16px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Les sources à partir desquelles le projet est rédigé</h2>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.65; color: #3B4B5B; max-width: 760px">Vous fournissez les documents que votre équipe compile aujourd’hui à la main. DossierPilot les lit et rédige la section – dans votre structure et votre style, car votre propre modèle Word sert de base.</p>
+<div class="g4"><div class="card"><h3 style="margin-top:0">Certificats d’analyse (CoA)</h3><p>Résultats par lot</p></div><div class="card"><h3 style="margin-top:0">Analyses de lots</h3><p>Données sur plusieurs lots</p></div><div class="card"><h3 style="margin-top:0">Rapports de stabilité</h3><p>Points de contrôle et conditions de stockage</p></div><div class="card"><h3 style="margin-top:0">Rapports de validation</h3><p>p. ex. validation du procédé et des méthodes</p></div></div>
+</section>
+<section class="wrap" style="padding-top: 48px; padding-bottom: 16px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Exemple : 3.2.P.3.5 validation du procédé</h2>
+<div class="ex"><div><span>Sans DossierPilot</span><span>5 jours-homme de rédaction</span></div><div><span>Avec DossierPilot</span><span>4 min de projet + env. 1 jour-homme de vérification</span></div><div><span>Gain</span><b>~80 %</b></div></div>
+</section>
+<section id="ablauf" style="background: #F7F9FB; margin-top: 56px">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 64px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Comment une section est rédigée</h2>
+<div class="g4"><div class="card"><span class="n">1</span><h3>Demande et sources</h3><p>Indiquez la section et transmettez les documents sources par e-mail ou Teams. Votre modèle Word se trouve dans SharePoint.</p></div><div class="card"><span class="n">2</span><h3>Projet sur votre modèle</h3><p>DossierPilot lit les sources et rédige la section – chaque affirmation avec sa source.</p></div><div class="card"><span class="n">3</span><h3>Lacunes rendues visibles</h3><p>Les informations manquantes ou contradictoires figurent dans une liste séparée, pas dans le texte.</p></div><div class="card"><span class="n">4</span><h3>Vérifier et valider</h3><p>Votre équipe vérifie, complète et valide. Aucune affirmation sans validation par un expert.</p></div></div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 64px; padding-bottom: 16px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Ce que vous recevez</h2>
+<ul class="get"><li><span>✓</span>Projet de la section sur votre modèle Word</li><li><span>✓</span>Une source pour chaque affirmation – fichier et page</li><li><span>✓</span>Liste des informations manquantes ou contradictoires</li><li><span>✓</span>Journal de contrôle par mission (audit trail ALCOA+)</li><li><span>✓</span>Après l’AMM : maintenance continue via la gestion du cycle de vie, sur la même base</li></ul>
+</section>
+<section class="wrap" style="padding-top: 56px; padding-bottom: 72px; max-width: 900px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Questions fréquentes sur la rédaction CMC</h2>
+<div style="margin-top: 24px"><details><summary>L’IA rédige-t-elle la section seule ?</summary><p>Non. DossierPilot fournit un projet avec une source pour chaque affirmation. Votre équipe vérifie, complète et valide – rien n’entre dans le dossier sans validation par un expert.</p></details><details><summary>Notre propre modèle est-il utilisé ?</summary><p>Oui. Le projet est rédigé sur votre modèle Word, pour que la structure et le style correspondent au reste de votre dossier.</p></details><details><summary>Que se passe-t-il si des informations manquent ou se contredisent ?</summary><p>DossierPilot liste séparément les informations manquantes ou contradictoires pour que votre équipe puisse les clarifier de façon ciblée.</p></details><details><summary>Où sont stockées nos données ?</summary><p>Exclusivement dans votre propre Microsoft 365, avec les services Azure dans une région de l’UE. L4C ne reçoit aucune donnée de dossier.</p></details><details><summary>Est-ce compatible avec notre outil eCTD ?</summary><p>Oui. DossierPilot rédige les documents Word ; votre outil de publication eCTD – p. ex. Lorenz docuBridge, Extedo ou Veeva Vault Submissions – constitue la soumission comme d’habitude.</p></details></div>
+</section>
+<section style="background: #E6F7F5">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 64px; text-align: center">
+<h2 style="margin: 0; font-size: 36px">Une nouvelle section en projet pilote</h2>
+<p style="margin: 14px auto 0; max-width: 680px; font-size: 17px; line-height: 1.6; color: #2A3A4A">Par exemple 3.2.P.3.5 validation du procédé – avec vos vraies données sources et votre modèle Word. Ensuite, vous décidez, sans engagement.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="margin-top: 24px; background: #0D1B2A; color: #FFFFFF">Demander une démo</a>
+<p style="margin: 18px 0 0; font-size: 15px"><a href="/fr.html">Retour à l’accueil : toutes les fonctions de DossierPilot</a></p>
+<p style="margin: 10px 0 0; font-size: 15px"><a href="/fr/donnees-stabilite/">Gestion du cycle de vie : mettre à jour les données de stabilité</a></p>
+</div>
+</section>
+</main>
+<footer style="background: #0D1B2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
+<span>DossierPilot – un produit de Landau4Consulting GmbH · Grünwald (Allemagne) · Partenaire Microsoft</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr.html" style="color: #A9B6C3">Accueil</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Mentions légales</a><a href="/datenschutz.html" style="color: #A9B6C3">Confidentialité</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Paramètres des cookies</a></span>
+</div>
+</footer>
+<!-- Cookie-/Tracking-Einwilligung -->
+<div id="dp-consent" role="dialog" aria-live="polite" aria-label="Paramètres des cookies" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">
+<p style="margin:0 0 14px;color:#FFFFFF;">Nous souhaitons mesurer si les visiteurs nous trouvent via nos annonces dans ChatGPT. Avec votre consentement, nous utilisons pour cela le pixel de mesure d’OpenAI. Plus d’informations dans notre <a href="/datenschutz.html" style="color:#2EC4B6;">politique de confidentialité</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+<button type="button" onclick="dpConsentChoice('granted')" style="background:#2EC4B6;color:#0D1B2A;border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700;">Accepter</button>
+<button type="button" onclick="dpConsentChoice('denied')" style="background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:10px 18px;cursor:pointer;font:inherit;font-weight:600;">Refuser</button>
+</div>
+</div>
+<script>
+function dpShowConsent() { var el = document.getElementById('dp-consent'); if (el) el.style.display = 'block'; }
+function dpConsentChoice(v) {
+  if (window.dpConsent) window.dpConsent.set(v);
+  var el = document.getElementById('dp-consent'); if (el) el.style.display = 'none';
+  if (v === 'denied') { try { if (window.oaiq) location.reload(); } catch (e) {} }
+}
+(function () { if (!window.dpConsent || !window.dpConsent.get()) dpShowConsent(); })();
+</script>
+</body>
+</html>

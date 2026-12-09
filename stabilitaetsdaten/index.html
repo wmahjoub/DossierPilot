@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- ChatGPT Ads Pixel (OpenAI) – lädt nur nach Einwilligung -->
+<script>
+(function (w, d) {
+  var KEY = 'dp_consent_ads';
+  function getConsent() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadPixel() {
+    if (w.oaiq) return;
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(w, d, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+    w.oaiq('init', { pixelId: 'B79khsevnYnTwcWmMLzxji' });
+  }
+  w.dpConsent = {
+    get: getConsent,
+    set: function (v) {
+      try { w.localStorage.setItem(KEY, v); } catch (e) {}
+      if (v === 'granted') loadPixel();
+    }
+  };
+  /* Conversion: Klick auf "Demo vereinbaren" / "Pilotprojekt besprechen" (Microsoft Bookings) */
+  w.dpTrackLead = function () {
+    if (getConsent() === 'granted' && w.oaiq) {
+      w.oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
+    }
+  };
+  if (getConsent() === 'granted') loadPixel();
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="bookings.cloud.microsoft"]');
+    if (a) w.dpTrackLead();
+  }, true);
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stabilitätsdaten in 3.2.P.8 aktualisieren – mit KI | DossierPilot</title>
+<meta name="description" content="Stabilitätsdaten in 3.2.P.8 und 3.2.S.7 aktualisieren: Werte aus Prüfberichten als Änderungsverfolgung in Word, bestehende Daten mitgeprüft, jeder Wert belegt.">
+<link rel="canonical" href="https://dossierpilot.ai/stabilitaetsdaten/">
+<link rel="alternate" hreflang="de" href="https://dossierpilot.ai/stabilitaetsdaten/">
+<link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/stability-data/">
+<link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/donnees-stabilite/">
+<link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/stability-data/">
+<meta property="og:title" content="Stabilitätsdaten in 3.2.P.8 aktualisieren – mit KI | DossierPilot">
+<meta property="og:description" content="Stabilitätsdaten in 3.2.P.8 und 3.2.S.7 aktualisieren: Werte aus Prüfberichten als Änderungsverfolgung in Word, bestehende Daten mitgeprüft, jeder Wert belegt.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dossierpilot.ai/stabilitaetsdaten/">
+<meta property="og:site_name" content="DossierPilot">
+<meta property="og:image" content="https://dossierpilot.ai/og-dossierpilot-de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "DossierPilot",
+    "item": "https://dossierpilot.ai/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Stabilitätsdaten",
+    "item": "https://dossierpilot.ai/stabilitaetsdaten/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Funktioniert das auch mit gescannten Prüfberichten?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja. DossierPilot liest Prüfberichte als Scan oder PDF, auch von mehreren Auftragslaboren und in mehreren Sprachen. Jeder übernommene Wert wird mit Datei und Seite belegt."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Werden Akzeptanzkriterien und Rundungen geprüft?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja. DossierPilot markiert zum Beispiel Werte, die ein Akzeptanzkriterium nur nach Rundung erfüllen. Berechnungen laufen deterministisch ohne KI."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Wer entscheidet über die Änderungen?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ihr Team. Alle Änderungen stehen als Änderungsverfolgung im Word-Dokument, keine Änderung wird ohne fachliche Prüfung und Freigabe übernommen."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Prüft DossierPilot auch die bereits eingetragenen Stabilitätsdaten?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja. Bei jedem Auftrag werden die bestehenden Werte gegen die Quellen geprüft. Befunde wie verschobene Zeilen oder kopierte Zahlenreihen landen in der Befundliste."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Brauchen wir dafür eine neue Software?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Nein. DossierPilot läuft in Ihrem Microsoft 365 – Teams, SharePoint, Word und Azure in einer EU-Region. Die Einreichung stellt wie gewohnt Ihr eCTD-Werkzeug zusammen."
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/space-grotesk-latin-700-normal.woff2) format('woff2')}
+
+*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D1B2A;background:#FFFFFF}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif}
+summary{cursor:pointer}
+@media (max-width: 760px){
+h1{font-size:34px!important;line-height:1.15!important}
+h2{font-size:30px!important}
+header nav{display:none!important}
+section > div, section{padding-left:20px!important;padding-right:20px!important}
+}
+html{scroll-behavior:smooth}
+</style>
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.st-r{display:grid;grid-template-columns:110px 1.3fr 1.7fr;gap:16px;padding:14px 0;border-top:1px solid #E8EDF2;font-size:15.5px;line-height:1.5;color:#2A3A4A}
+.st-r.h{border-top:0;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#5A6B7B}
+.st-c{font-weight:700;color:#0B6E6E}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+.card{background:#FFFFFF;border:1px solid #DCE3EA;border-radius:14px;padding:22px}
+.card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;font-size:15px;line-height:1.55;color:#3B4B5B}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700}
+.dk{background:#182A3E;border-radius:14px;padding:20px}.dk p{margin:6px 0 0;font-size:15px;color:#C9D3DD}.dk .t{margin:0;font-weight:700;font-size:17px;color:#FFFFFF}
+.get{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:16.5px;color:#2A3A4A}.get li{display:flex;gap:12px}.get span{color:#0B6E6E;font-weight:700}
+details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+details{margin-top:12px}summary{font-weight:600;font-size:17px}details p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#3B4B5B}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.lang a{padding:4px 10px;border-radius:6px;color:#3B4B5B;text-decoration:none;font-weight:500;font-size:14px}.lang a[aria-current]{background:#0D1B2A;color:#FFFFFF;font-weight:600}
+@media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.st-r{grid-template-columns:1fr;gap:2px}.st-r.h{display:none}h1{font-size:34px!important}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">KI-Agent für CMC-Dossiers (Modul 3)</span></a>
+<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="/#agenten" style="color: #3B4B5B; text-decoration: none">Funktionen</a>
+<a href="/#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
+<a href="/#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
+<a href="/#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Demo vereinbaren</a>
+</nav>
+<span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/stabilitaetsdaten/" aria-current="page">DE</a><a href="/en/stability-data/">EN</a><a href="/fr/donnees-stabilite/">FR</a></span>
+</div>
+</header>
+<main>
+<section style="background: #F7F9FB">
+<div class="wrap" style="padding-top: 28px; padding-bottom: 56px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5A6B7B"><a href="/">DossierPilot</a> › Stabilitätsdaten</nav>
+<p style="margin: 28px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #0B6E6E">Lifecycle-Pflege · 3.2.P.8 und 3.2.S.7</p>
+<h1 style="margin: 12px 0 0; font-size: 48px; line-height: 1.1; letter-spacing: -1px; max-width: 920px">Stabilitätsdaten in Modul 3 aktualisieren – in Minuten statt Stunden</h1>
+<p style="margin: 20px 0 0; font-size: 19px; line-height: 1.6; color: #3B4B5B; max-width: 800px">Neue Stabilitätszeitpunkte, neue Chargen, neue Labore: DossierPilot überträgt die Werte aus Ihren Prüfberichten direkt in Ihr zugelassenes Word-Dokument, prüft dabei die bestehenden Daten mit und belegt jeden Wert mit Datei und Seite.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="background: #2EC4B6; color: #0D1B2A">Stabilitäts-Update als Pilot besprechen</a>
+<a class="btn" href="#ablauf" style="background: #FFFFFF; border: 1px solid #C9D3DD; color: #0D1B2A; font-weight: 600">So läuft ein Update</a>
+</div>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 16px 56px"><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">4 Min.</b><span style="font-size:14px;color:#4A5A6A">statt 3 Std. je Stabilitäts-Update</span></p><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">~30 Min.</b><span style="font-size:14px;color:#4A5A6A">Prüfung durch Ihr Team</span></p><p style="margin:0"><b style="display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#0B6E6E">100 %</b><span style="font-size:14px;color:#4A5A6A">der Werte mit Quelle belegt</span></p></div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 64px; padding-bottom: 24px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Welche Abschnitte ein Stabilitäts-Update betrifft</h2>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.65; color: #3B4B5B; max-width: 760px">Ein neuer Stabilitätszeitpunkt ändert selten nur eine Tabelle. DossierPilot erkennt aus dem Auftrag, welche Abschnitte betroffen sind, und bearbeitet sie in einem Durchgang.</p>
+<div style="margin-top: 24px"><div class="st-r h"><span>Abschnitt</span><span>Inhalt</span><span>Was DossierPilot liefert</span></div><div class="st-r"><span class="st-c">3.2.P.8.1</span><span><strong>Stability summary and conclusions</strong></span><span>Textvorschlag, wenn neue Daten bisherige Aussagen widerlegen</span></div><div class="st-r"><span class="st-c">3.2.P.8.3</span><span><strong>Stability data</strong></span><span>Neue Zeitpunkte als Änderungsverfolgung in den Tabellen, Quelle je Wert</span></div><div class="st-r"><span class="st-c">3.2.S.7</span><span><strong>Stability (Wirkstoff)</strong></span><span>Gleicher Ablauf für die Stabilitätsdaten des Wirkstoffs</span></div></div>
+</section>
+<section class="wrap" style="padding-top: 48px; padding-bottom: 24px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Warum Stabilitäts-Updates so fehleranfällig sind</h2>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.65; color: #3B4B5B; max-width: 760px">Stabilitätstabellen werden über Jahre fortgeschrieben. Die Prüfberichte kommen von verschiedenen Auftragslaboren, oft als gedrehte Scans, in mehreren Sprachen und mit eigener Nomenklatur. Jeder Wert wird von Hand übertragen – und mit jedem Update steigt die Chance, dass ein alter Fehler einfach mitwandert. Neue Daten können außerdem Aussagen in 3.2.P.8.1 widerlegen, ohne dass es jemand bemerkt.</p>
+</section>
+<section id="ablauf" style="background: #F7F9FB; margin-top: 48px">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 64px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">So läuft ein Stabilitäts-Update mit DossierPilot</h2>
+<div class="g4"><div class="card"><span class="n">1</span><h3>Auftrag in Teams</h3><p>Neue Stabilitätszeitpunkte und Prüfberichte per Mail oder Teams an DossierPilot geben.</p></div><div class="card"><span class="n">2</span><h3>Daten auslesen und abgleichen</h3><p>DossierPilot liest die Berichte aus und vergleicht jeden Wert mit Ihrem zugelassenen Dossier.</p></div><div class="card"><span class="n">3</span><h3>Eintragen und Befunde melden</h3><p>Neue Werte kommen als Änderungsverfolgung in Ihr Word-Dokument, Auffälligkeiten in die Befundliste.</p></div><div class="card"><span class="n">4</span><h3>Prüfen und freigeben</h3><p>Ihr Team sieht jede Änderung mit Quelle und gibt frei – rund 30 Minuten statt 3 Stunden Handarbeit.</p></div></div>
+<p style="margin: 20px 0 0; font-size: 15px; color: #4A5A6A">Mehr zum Ablauf und zur Freigabe: <a href="/#ablauf">So funktioniert DossierPilot</a></p>
+</div>
+</section>
+<section style="background: #0D1B2A; color: #FFFFFF">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 64px">
+<p style="margin: 0; color: #2EC4B6; font-weight: 700; font-size: 14px; letter-spacing: 1px; text-transform: uppercase">Aus einem Pilotauftrag</p>
+<h2 style="margin: 12px 0 0; font-size: 36px; line-height: 1.2">1 Stabilitäts-Update, 9 Prüfberichte, 3 Labore – 10 Befunde</h2>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: 17px; line-height: 1.6; color: #C9D3DD">Beim Eintragen der neuen Zeitpunkte hat DossierPilot zehn Befunde in den bestehenden Daten gefunden, davon zwei kritisch. Typische Fälle:</p>
+<div class="g4"><div class="dk"><p class="t">Verschobene Zeilen</p><p>Werte stehen unter dem falschen Parameter.</p></div><div class="dk"><p class="t">Kopierte Zahlenreihe</p><p>Gleiche Werte bei zwei verschiedenen Chargen.</p></div><div class="dk"><p class="t">Abweichende Spezifikation</p><p>Drei Akzeptanzkriterien für denselben Prüfparameter.</p></div><div class="dk"><p class="t">Veraltete Aussage</p><p>Aussage in 3.2.P.8.1 durch neue Daten widerlegt.</p></div></div>
+</div>
+</section>
+<section class="wrap" style="padding-top: 64px; padding-bottom: 24px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Was Sie nach jedem Auftrag bekommen</h2>
+<ul class="get"><li><span>✓</span>Word-Dokument mit Änderungsverfolgung – nur die Änderung, Ihre Vorlage bleibt</li><li><span>✓</span>Befundliste zu den bestehenden Daten (Kritisch / Major / Minor)</li><li><span>✓</span>Textvorschlag für 3.2.P.8.1, wenn neue Daten bisherige Aussagen widerlegen</li><li><span>✓</span>Prüfprotokoll: Quelle je Wert mit Datei und Seite</li><li><span>✓</span>Status des Abschnitts in Ihrer SharePoint-Übersicht</li></ul>
+</section>
+<section class="wrap" style="padding-top: 56px; padding-bottom: 72px; max-width: 900px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Häufige Fragen zu Stabilitäts-Updates</h2>
+<div style="margin-top: 24px"><details><summary>Funktioniert das auch mit gescannten Prüfberichten?</summary><p>Ja. DossierPilot liest Prüfberichte als Scan oder PDF, auch von mehreren Auftragslaboren und in mehreren Sprachen. Jeder übernommene Wert wird mit Datei und Seite belegt.</p></details><details><summary>Werden Akzeptanzkriterien und Rundungen geprüft?</summary><p>Ja. DossierPilot markiert zum Beispiel Werte, die ein Akzeptanzkriterium nur nach Rundung erfüllen. Berechnungen laufen deterministisch ohne KI.</p></details><details><summary>Wer entscheidet über die Änderungen?</summary><p>Ihr Team. Alle Änderungen stehen als Änderungsverfolgung im Word-Dokument, keine Änderung wird ohne fachliche Prüfung und Freigabe übernommen.</p></details><details><summary>Prüft DossierPilot auch die bereits eingetragenen Stabilitätsdaten?</summary><p>Ja. Bei jedem Auftrag werden die bestehenden Werte gegen die Quellen geprüft. Befunde wie verschobene Zeilen oder kopierte Zahlenreihen landen in der Befundliste.</p></details><details><summary>Brauchen wir dafür eine neue Software?</summary><p>Nein. DossierPilot läuft in Ihrem Microsoft 365 – Teams, SharePoint, Word und Azure in einer EU-Region. Die Einreichung stellt wie gewohnt Ihr eCTD-Werkzeug zusammen.</p></details></div>
+</section>
+<section style="background: #E6F7F5">
+<div class="wrap" style="padding-top: 56px; padding-bottom: 64px; text-align: center">
+<h2 style="margin: 0; font-size: 36px">Ihr nächstes Stabilitäts-Update als Pilotprojekt</h2>
+<p style="margin: 14px auto 0; max-width: 680px; font-size: 17px; line-height: 1.6; color: #2A3A4A">Wir aktualisieren einen Abschnitt 3.2.P.8.3 mit Ihren echten Prüfberichten und Ihrer Word-Vorlage. Danach entscheiden Sie – unverbindlich.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="margin-top: 24px; background: #0D1B2A; color: #FFFFFF">Demo vereinbaren</a>
+<p style="margin: 18px 0 0; font-size: 15px"><a href="/">Zur Startseite: alle Funktionen von DossierPilot</a></p>
+<p style="margin: 10px 0 0; font-size: 15px"><a href="/dossier-erstellung/">Dossier-Erstellung: neue Abschnitte in 3.2.S und 3.2.P</a></p>
+</div>
+</section>
+</main>
+<footer style="background: #0D1B2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
+<span>DossierPilot – ein Produkt der Landau4Consulting GmbH · Grünwald · Microsoft-Partner</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/" style="color: #A9B6C3">Startseite</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Impressum</a><a href="/datenschutz.html" style="color: #A9B6C3">Datenschutz</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Cookie-Einstellungen</a></span>
+</div>
+</footer>
+<!-- Cookie-/Tracking-Einwilligung -->
+<div id="dp-consent" role="dialog" aria-live="polite" aria-label="Cookie-Einstellungen" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">
+<p style="margin:0 0 14px;color:#FFFFFF;">Wir möchten messen, ob Besucher über unsere Anzeigen in ChatGPT zu uns finden. Dafür nutzen wir mit Ihrer Einwilligung das Mess-Pixel von OpenAI. Mehr in der <a href="/datenschutz.html" style="color:#2EC4B6;">Datenschutzerklärung</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+<button type="button" onclick="dpConsentChoice('granted')" style="background:#2EC4B6;color:#0D1B2A;border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700;">Akzeptieren</button>
+<button type="button" onclick="dpConsentChoice('denied')" style="background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:10px 18px;cursor:pointer;font:inherit;font-weight:600;">Ablehnen</button>
+</div>
+</div>
+<script>
+function dpShowConsent() { var el = document.getElementById('dp-consent'); if (el) el.style.display = 'block'; }
+function dpConsentChoice(v) {
+  if (window.dpConsent) window.dpConsent.set(v);
+  var el = document.getElementById('dp-consent'); if (el) el.style.display = 'none';
+  if (v === 'denied') { try { if (window.oaiq) location.reload(); } catch (e) {} }
+}
+(function () { if (!window.dpConsent || !window.dpConsent.get()) dpShowConsent(); })();
+</script>
+</body>
+</html>

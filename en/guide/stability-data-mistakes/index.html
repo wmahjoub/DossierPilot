@@ -213,7 +213,8 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 header.hdk{background:#0D1B2A;border-bottom:1px solid rgba(255,255,255,.08)}
 header.hdk .hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 header.hdk .hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
-header.hdk .hd nav>a,header.hdk .hd nav .dd>a{color:#C9D3DD;text-decoration:none}
+header.hdk .hd nav>a,header.hdk .hd nav .dd>a{color:#C9D3DD;text-decoration:none;white-space:nowrap}
+@media (max-width:1240px){header.hdk .hd nav{gap:18px;font-size:14.5px}header.hdk .hd{gap:18px}}
 header.hdk .hd nav>a:hover,header.hdk .hd nav .dd>a:hover{color:#FFFFFF}
 header.hdk .rt{display:flex;align-items:center;gap:14px}
 header.hdk .lg a{padding:3px 8px;border-radius:6px;color:#8FA0B0;text-decoration:none;font-size:13px;font-weight:600}
@@ -226,7 +227,7 @@ header.hdk .dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1
 header.hdk .dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}
 header.hdk .dd:hover .dd-m,header.hdk .dd:focus-within .dd-m{display:block}
 header.hdk .mnav{display:none}
-@media (max-width:900px){header.hdk .hd nav{display:none}header.hdk .hd{padding:12px 16px;gap:10px}header.hdk .rt{gap:8px}header.hdk .cta{padding:8px 12px;font-size:13.5px}header.hdk .lg a{padding:3px 5px}
+@media (max-width:1080px){header.hdk .hd nav{display:none}header.hdk .hd{padding:12px 16px;gap:10px}header.hdk .rt{gap:8px}header.hdk .cta{padding:8px 12px;font-size:13.5px}header.hdk .lg a{padding:3px 5px}
 header.hdk .mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 16px 14px}
 header.hdk .mnav a{padding:7px 12px;border-radius:999px;background:rgba(46,196,182,.12);color:#7FE3D9;text-decoration:none;font-size:14px;font-weight:600}}
 @media (max-width:520px){header.hdk .cta .l{display:none}header.hdk .cta .s{display:inline!important}}
@@ -238,7 +239,7 @@ header.hdk .mnav a{padding:7px 12px;border-radius:999px;background:rgba(46,196,1
 <a href="/en.html#ablauf">How it works</a>
 <a href="/en.html#sicherheit">Security</a>
 <a href="/en/guide/">Guide</a>
-<span class="dd"><a href="/en/about-us/" aria-haspopup="true">Company ▾</a><span class="dd-m"><span class="dd-in"><a href="/en/about-us/">About us</a><a href="/en/about-us/#team">Team</a><a href="/en/about-us/#kontakt">Contact</a></span></span></span>
+<a href="/en/about-us/">About us</a>
 </nav>
 <div class="rt">
 <span class="lg"><a href="/ratgeber/stabilitaetsdaten-fehler/">DE</a><a href="/en/guide/stability-data-mistakes/" aria-current="page">EN</a><a href="/fr/guide/erreurs-donnees-stabilite/">FR</a></span>

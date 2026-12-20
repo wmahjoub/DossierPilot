@@ -201,66 +201,67 @@ html{scroll-behavior:smooth}
 <body>
 <div style="width: 100%; background: #FFFFFF">
 
-<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2; position: sticky; top: 0; z-index: 40">
+<header class="hdk" style="position: sticky; top: 0; z-index: 40">
 <style>
-.hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
-.hd nav>a,.hd nav .dd>a{color:#3B4B5B;text-decoration:none}
-.hd .rt{display:flex;align-items:center;gap:14px}
-.hd .lg a{padding:3px 8px;border-radius:6px;color:#5A6B7B;text-decoration:none;font-size:13px;font-weight:600}
-.hd .lg a[aria-current]{background:#EEF2F6;color:#0D1B2A}
-.hd .cta{padding:10px 18px;border-radius:9px;background:#0D1B2A;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap}
-@media (max-width:900px){.hd nav{display:none}.hd{padding:12px 16px;gap:10px}.hd .rt{gap:8px}.hd .cta{padding:8px 12px;font-size:13.5px}.hd .lg a{padding:3px 5px}}
-@media (max-width:520px){.hd .cta .l{display:none}.hd .cta .s{display:inline!important}}
+header.hdk{background:#0D1B2A;border-bottom:1px solid rgba(255,255,255,.08)}
+header.hdk .hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+header.hdk .hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+header.hdk .hd nav>a,header.hdk .hd nav .dd>a{color:#C9D3DD;text-decoration:none}
+header.hdk .hd nav>a:hover,header.hdk .hd nav .dd>a:hover{color:#FFFFFF}
+header.hdk .rt{display:flex;align-items:center;gap:14px}
+header.hdk .lg a{padding:3px 8px;border-radius:6px;color:#8FA0B0;text-decoration:none;font-size:13px;font-weight:600}
+header.hdk .lg a[aria-current]{background:rgba(255,255,255,.1);color:#FFFFFF}
+header.hdk .cta{padding:10px 18px;border-radius:9px;background:#2EC4B6;color:#0D1B2A;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap}
+header.hdk .dd{position:relative;display:inline-block}
+header.hdk .dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}
+header.hdk .dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.18);padding:8px;min-width:240px}
+header.hdk .dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}
+header.hdk .dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}
+header.hdk .dd:hover .dd-m,header.hdk .dd:focus-within .dd-m{display:block}
+header.hdk .mnav{display:none}
+@media (max-width:900px){header.hdk .hd nav{display:none}header.hdk .hd{padding:12px 16px;gap:10px}header.hdk .rt{gap:8px}header.hdk .cta{padding:8px 12px;font-size:13.5px}header.hdk .lg a{padding:3px 5px}
+header.hdk .mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 16px 14px}
+header.hdk .mnav a{padding:7px 12px;border-radius:999px;background:rgba(46,196,182,.12);color:#7FE3D9;text-decoration:none;font-size:14px;font-weight:600}}
+@media (max-width:520px){header.hdk .cta .l{display:none}header.hdk .cta .s{display:inline!important}}
 </style>
 <div class="hd">
-<a href="#top" style="text-decoration:none;color:#0D1B2A;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;letter-spacing:-0.5px">Dossier<span style="color:#0B6E6E">Pilot</span></a>
+<a href="/fr.html" style="text-decoration:none;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;letter-spacing:-0.5px">Dossier<span style="color:#2EC4B6">Pilot</span></a>
 <nav aria-label="Navigation">
-<span class="dd"><a href="#agenten" aria-haspopup="true">Fonctions ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></span></span></span>
-<a href="#ablauf">Fonctionnement</a>
-<a href="#sicherheit">Sécurité</a>
-<a href="#faq">FAQ</a>
+<span class="dd"><a href="/fr.html#agenten" aria-haspopup="true">Fonctions ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></span></span></span>
+<a href="/fr.html#ablauf">Fonctionnement</a>
+<a href="/fr.html#sicherheit">Sécurité</a>
 <a href="/fr/guide/">Guide</a>
+<span class="dd"><a href="/fr/a-propos/" aria-haspopup="true">Entreprise ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/a-propos/">À propos</a><a href="/fr/a-propos/#team">Équipe</a><a href="/fr/a-propos/#kontakt">Contact</a></span></span></span>
 </nav>
 <div class="rt">
-<span class="lg"><a href="./">DE</a><a href="fr.html" aria-current="page">FR</a><a href="en.html">EN</a></span>
+<span class="lg"><a href="/">DE</a><a href="/en.html">EN</a><a href="/fr.html" aria-current="page">FR</a></span>
 <a class="cta" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener"><span class="l">Demander une démo</span><span class="s" style="display:none">Démo</span></a>
 </div>
 </div>
-<div class="mnav" role="navigation" aria-label="Fonctions"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></div>
+<div class="mnav" role="navigation" aria-label="Menu"><a href="/fr/donnees-stabilite/">Données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a><a href="/fr/guide/">Guide</a><a href="/fr/a-propos/">À propos</a></div>
 </header>
 
-<section id="top" style="background: #F7F9FB">
+<section id="top" class="hx">
 <style>
-.ha{max-width:900px;margin:0 auto;padding:72px 32px 64px;text-align:center}
-.ha .pr{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0;padding:0;list-style:none}
-.ha .pr li{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #E3E8EE;color:#6A7987;font-size:15px}
-.ha .pr li span{color:#C0392B;font-weight:700}
-.ha .ar{margin:22px auto 18px;width:2px;height:34px;background:linear-gradient(#C9D3DD,#2EC4B6)}
-.ha .kk{display:block;margin-bottom:14px;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E}
-@media (max-width:760px){.ha{padding:44px 20px 48px}.ha h1{font-size:38px!important}.ha .pr li{font-size:14px}}
+.hx{position:relative;overflow:hidden;background:linear-gradient(135deg,#0D1B2A 0%,#123247 55%,#0B6E6E 140%)}
+.hx:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 50% 85%,rgba(46,196,182,.14),transparent 70%);pointer-events:none}
+.hx:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(90deg,transparent 35%,#000 100%);mask-image:linear-gradient(90deg,transparent 35%,#000 100%);pointer-events:none;opacity:.5}
+.hx .in{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:96px 32px 100px;text-align:center}
+.hx .kk{margin:0 0 16px;font-size:13.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#2EC4B6}
+.hx h1{margin:0;font-size:56px;line-height:1.06;letter-spacing:-1px;color:#FFFFFF}
+.hx h1 span{color:#2EC4B6}
+.hx .ld{margin:22px auto 0;font-size:18.5px;line-height:1.65;color:#D0DCE6;max-width:700px}
+.hx .bt{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.hx .b1{padding:15px 28px;border-radius:10px;background:#2EC4B6;color:#0D1B2A;text-decoration:none;font-weight:700;font-size:16px;box-shadow:0 0 28px rgba(46,196,182,.35)}
+.hx .b2{padding:15px 28px;border-radius:10px;border:1px solid rgba(255,255,255,.25);color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px}
+.hx .ms{margin:22px 0 0;display:flex;justify-content:center;align-items:center;gap:8px;font-size:14.5px;color:#9FB0C0}
+@media (max-width:760px){.hx .in{padding:56px 20px 60px}.hx h1{font-size:38px}.hx .ld{font-size:17px}}
 </style>
-<div class="ha">
-<p style="margin:0 0 14px;font-size:15px;font-weight:600;color:#6A7987">Aujourd’hui dans beaucoup d’équipes réglementaires :</p>
-<ul class="pr"><li><span>✕</span>Recopier des valeurs depuis des PDF et des scans</li><li><span>✕</span>Mettre à jour les tableaux à la main</li><li><span>✕</span>Découvrir les erreurs à la demande de l’autorité</li></ul>
-<div class="ar" aria-hidden="true"></div>
-<h1 style="margin: 0; font-size: 56px; line-height: 1.08; letter-spacing: -1px"><span class="kk">IA pour les affaires réglementaires · Automatisation de la documentation CMC</span>Votre Module&nbsp;3. Toujours à jour.<br><span style="color:#0B6E6E">Chaque valeur tracée.</span></h1>
-<p style="margin: 22px auto 0; font-size: 19px; line-height: 1.6; color: #3B4B5B; max-width: 640px">DossierPilot intègre les modifications post-AMM et rédige de nouvelles sections – directement dans vos documents Word, avec une source pour chaque valeur.</p>
-<div style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
-<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 15px 28px; border-radius: 10px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700; font-size: 16px">Demander une démo</a>
-<a href="#beispiel" style="padding: 15px 28px; border-radius: 10px; background: #FFFFFF; border: 1px solid #C9D3DD; color: #0D1B2A; text-decoration: none; font-weight: 600; font-size: 16px">Voir un exemple</a>
-</div>
-<p style="margin: 20px 0 0; display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #0D1B2A"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Vos données restent dans votre Microsoft 365</p>
-</div>
-</section>
-
-<section aria-label="Chiffres clés" style="background: #0D1B2A">
-<style>.kp{max-width:1200px;margin:0 auto;padding:26px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kp p{margin:0}.kp b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#2EC4B6}.kp span{font-size:14px;color:#C9D3DD}@media (max-width:760px){.kp{grid-template-columns:1fr 1fr}}</style>
-<div class="kp">
-<p><b>4 min</b><span>au lieu de 3 h par mise à jour de stabilité</span></p>
-<p><b>~80 %</b><span>d’effort en moins, vérification comprise</span></p>
-<p><b>100 %</b><span>des valeurs sourcées (fichier et page)</span></p>
-<p><b>0</b><span>modification sans votre validation</span></p>
+<div class="in">
+<h1><span class="kk" style="display:block">IA pour les affaires réglementaires · Automatisation de la documentation CMC</span>Votre Module&nbsp;3. Toujours&nbsp;à&nbsp;jour.<br><span>Chaque valeur tracée.</span></h1>
+<p class="ld">Ressaisir des valeurs depuis des PDF, vérifier des tableaux à la main, traîner d’anciennes erreurs de version en version : DossierPilot s’en charge. L’agent IA intègre les modifications post-AMM et rédige de nouvelles sections – directement dans vos documents Word, avec une source pour chaque valeur.</p>
+<div class="bt"><a class="b1" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener">Demander une démo</a><a class="b2" href="#beispiel">Voir un exemple</a></div>
+<p class="ms"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2EC4B6" stroke-width="2.2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Vos données restent dans votre Microsoft&nbsp;365</p>
 </div>
 </section>
 
@@ -304,6 +305,17 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 </section>
+
+<section aria-label="Chiffres clés" style="background: #0D1B2A">
+<style>.kp{max-width:1200px;margin:0 auto;padding:26px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kp p{margin:0}.kp b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#2EC4B6}.kp span{font-size:14px;color:#C9D3DD}@media (max-width:760px){.kp{grid-template-columns:1fr 1fr}}</style>
+<div class="kp">
+<p><b>4 min</b><span>au lieu de 3 h par mise à jour de stabilité</span></p>
+<p><b>~80 %</b><span>d’effort en moins, vérification comprise</span></p>
+<p><b>100 %</b><span>des valeurs sourcées (fichier et page)</span></p>
+<p><b>0</b><span>modification sans votre validation</span></p>
+</div>
+</section>
+
 
 <section id="agenten" aria-labelledby="agenten-h" style="background: #F7F9FB">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px">

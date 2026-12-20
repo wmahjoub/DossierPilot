@@ -208,20 +208,44 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 </style>
 </head>
 <body>
-<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">KI-Agent für CMC-Dossiers (Modul 3)</span></a>
-<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<span class="dd"><a href="/#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
-<a href="/#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
-<a href="/#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
-<a href="/#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
-<a href="/ratgeber/" style="color: #0B6E6E; text-decoration: none; font-weight: 700">Ratgeber</a>
-<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Demo vereinbaren</a>
+<header class="hdk" style="position: sticky; top: 0; z-index: 40">
+<style>
+header.hdk{background:#0D1B2A;border-bottom:1px solid rgba(255,255,255,.08)}
+header.hdk .hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+header.hdk .hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+header.hdk .hd nav>a,header.hdk .hd nav .dd>a{color:#C9D3DD;text-decoration:none}
+header.hdk .hd nav>a:hover,header.hdk .hd nav .dd>a:hover{color:#FFFFFF}
+header.hdk .rt{display:flex;align-items:center;gap:14px}
+header.hdk .lg a{padding:3px 8px;border-radius:6px;color:#8FA0B0;text-decoration:none;font-size:13px;font-weight:600}
+header.hdk .lg a[aria-current]{background:rgba(255,255,255,.1);color:#FFFFFF}
+header.hdk .cta{padding:10px 18px;border-radius:9px;background:#2EC4B6;color:#0D1B2A;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap}
+header.hdk .dd{position:relative;display:inline-block}
+header.hdk .dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}
+header.hdk .dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.18);padding:8px;min-width:240px}
+header.hdk .dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}
+header.hdk .dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}
+header.hdk .dd:hover .dd-m,header.hdk .dd:focus-within .dd-m{display:block}
+header.hdk .mnav{display:none}
+@media (max-width:900px){header.hdk .hd nav{display:none}header.hdk .hd{padding:12px 16px;gap:10px}header.hdk .rt{gap:8px}header.hdk .cta{padding:8px 12px;font-size:13.5px}header.hdk .lg a{padding:3px 5px}
+header.hdk .mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 16px 14px}
+header.hdk .mnav a{padding:7px 12px;border-radius:999px;background:rgba(46,196,182,.12);color:#7FE3D9;text-decoration:none;font-size:14px;font-weight:600}}
+@media (max-width:520px){header.hdk .cta .l{display:none}header.hdk .cta .s{display:inline!important}}
+</style>
+<div class="hd">
+<a href="/" style="text-decoration:none;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;letter-spacing:-0.5px">Dossier<span style="color:#2EC4B6">Pilot</span></a>
+<nav aria-label="Navigation">
+<span class="dd"><a href="/#agenten" aria-haspopup="true">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
+<a href="/#ablauf">So funktioniert’s</a>
+<a href="/#sicherheit">Sicherheit</a>
+<a href="/ratgeber/">Ratgeber</a>
+<span class="dd"><a href="/ueber-uns/" aria-haspopup="true">Unternehmen ▾</a><span class="dd-m"><span class="dd-in"><a href="/ueber-uns/">Über uns</a><a href="/ueber-uns/#team">Team</a><a href="/ueber-uns/#kontakt">Kontakt</a></span></span></span>
 </nav>
-<span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/ratgeber/variations-modul-3/" aria-current="page">DE</a><a href="/en/guide/variations-module-3/">EN</a><a href="/fr/guide/variations-module-3/">FR</a></span>
+<div class="rt">
+<span class="lg"><a href="/ratgeber/variations-modul-3/" aria-current="page">DE</a><a href="/en/guide/variations-module-3/">EN</a><a href="/fr/guide/variations-module-3/">FR</a></span>
+<a class="cta" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener"><span class="l">Demo vereinbaren</span><span class="s" style="display:none">Demo</span></a>
 </div>
-<div class="mnav" role="navigation" aria-label="Funktionen"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a><a href="/ratgeber/">Ratgeber</a></div>
+</div>
+<div class="mnav" role="navigation" aria-label="Menü"><a href="/stabilitaetsdaten/">Stabilitätsdaten</a><a href="/dossier-erstellung/">Dossier-Erstellung</a><a href="/ratgeber/">Ratgeber</a><a href="/ueber-uns/">Über uns</a></div>
 </header>
 <main>
 <article class="rw art" style="padding-top:28px;padding-bottom:72px">

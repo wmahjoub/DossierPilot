@@ -107,7 +107,7 @@
     "name": "Does DossierPilot also check the stability data already in the dossier?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Yes. On every job the existing values are checked against the sources. Findings such as shifted rows or copied number series go into the findings list."
+     "text": "Yes. On every job the existing values are checked against the sources. Findings such as shifted rows or copied number series are listed in the change log."
     }
    },
    {
@@ -174,11 +174,12 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 <a href="/en.html#ablauf" style="color: #3B4B5B; text-decoration: none">How it works</a>
 <a href="/en.html#sicherheit" style="color: #3B4B5B; text-decoration: none">Security</a>
 <a href="/en.html#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<a href="/en/guide/" style="color: #3B4B5B; text-decoration: none">Guide</a>
 <a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Book a demo</a>
 </nav>
 <span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/stabilitaetsdaten/">DE</a><a href="/en/stability-data/" aria-current="page">EN</a><a href="/fr/donnees-stabilite/">FR</a></span>
 </div>
-<div class="mnav" role="navigation" aria-label="Features"><a href="/en/stability-data/">Stability data updates</a><a href="/en/cmc-authoring/">CMC authoring</a></div>
+<div class="mnav" role="navigation" aria-label="Features"><a href="/en/stability-data/">Stability data updates</a><a href="/en/cmc-authoring/">CMC authoring</a><a href="/en/guide/">Guide</a></div>
 </header>
 <main>
 <section style="background: #F7F9FB">
@@ -206,7 +207,7 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 <section id="ablauf" style="background: #F7F9FB; margin-top: 48px">
 <div class="wrap" style="padding-top: 56px; padding-bottom: 64px">
 <h2 style="margin: 0; font-size: 36px; line-height: 1.2">How a stability update works with DossierPilot</h2>
-<div class="g4"><div class="card"><span class="n">1</span><h3>Request in Teams</h3><p>Send new stability time points and test reports to DossierPilot by email or Teams.</p></div><div class="card"><span class="n">2</span><h3>Extract and compare</h3><p>DossierPilot reads the reports and compares every value with your approved dossier.</p></div><div class="card"><span class="n">3</span><h3>Enter and flag</h3><p>New values go into your Word document as tracked changes, anomalies into the findings list.</p></div><div class="card"><span class="n">4</span><h3>Review and approve</h3><p>Your team sees every change with its source and approves – about 30 minutes instead of 3 hours of manual work.</p></div></div>
+<div class="g4"><div class="card"><span class="n">1</span><h3>Choose and upload</h3><p>In the Teams chat, choose “Update existing section”, pick the section and upload the Word document and test reports (PDF).</p></div><div class="card"><span class="n">2</span><h3>Extract and compare</h3><p>DossierPilot reads the reports and compares every value with your approved dossier.</p></div><div class="card"><span class="n">3</span><h3>Enter and flag</h3><p>New values go into your Word document as tracked changes, anomalies into the change log.</p></div><div class="card"><span class="n">4</span><h3>Review and approve</h3><p>Your team sees every change with its source and approves – about 30 minutes instead of 3 hours of manual work.</p></div></div>
 <p style="margin: 20px 0 0; font-size: 15px; color: #4A5A6A">More on the workflow and approval: <a href="/en.html#ablauf">How DossierPilot works</a></p>
 </div>
 </section>
@@ -220,11 +221,12 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 </section>
 <section class="wrap" style="padding-top: 64px; padding-bottom: 24px">
 <h2 style="margin: 0; font-size: 36px; line-height: 1.2">What you get after every job</h2>
-<ul class="get"><li><span>✓</span>Word document with tracked changes – only the change, your template stays</li><li><span>✓</span>Findings list on the existing data (critical / major / minor)</li><li><span>✓</span>Text proposal for 3.2.P.8.1 when new data contradicts existing statements</li><li><span>✓</span>Audit log: a source for every value with file and page</li><li><span>✓</span>Section status in your SharePoint overview</li></ul>
+<ul class="get"><li><span>✓</span>Word document with tracked changes – only the change, your template stays</li><li><span>✓</span>Change log with all changes and findings on the existing data (critical / major / minor)</li><li><span>✓</span>Text proposal for 3.2.P.8.1 when new data contradicts existing statements</li><li><span>✓</span>Audit log: a source for every value with file and page</li><li><span>✓</span>Section status in your SharePoint overview</li></ul>
 </section>
 <section class="wrap" style="padding-top: 56px; padding-bottom: 72px; max-width: 900px">
+<p style="margin: 0 0 22px; padding: 16px 20px; border-radius: 12px; background: #F7F9FB; font-size: 16px">Guide: <a href="/en/guide/stability-data-mistakes/">The 5 most common mistakes with stability data – with checklist</a></p>
 <h2 style="margin: 0; font-size: 36px; line-height: 1.2">Frequently asked questions on stability updates</h2>
-<div style="margin-top: 24px"><details><summary>Does it work with scanned test reports?</summary><p>Yes. DossierPilot reads test reports as scans or PDFs, including from several contract labs and in several languages. Every value taken over is sourced to file and page.</p></details><details><summary>Are acceptance criteria and rounding checked?</summary><p>Yes. For example, DossierPilot flags values that meet an acceptance criterion only after rounding. Calculations run deterministically without AI.</p></details><details><summary>Who decides on the changes?</summary><p>Your team. All changes appear as tracked changes in the Word document; no change is accepted without expert review and approval.</p></details><details><summary>Does DossierPilot also check the stability data already in the dossier?</summary><p>Yes. On every job the existing values are checked against the sources. Findings such as shifted rows or copied number series go into the findings list.</p></details><details><summary>Do we need new software?</summary><p>No. DossierPilot runs in your Microsoft 365 – Teams, SharePoint, Word and Azure in an EU region. Your eCTD tool compiles the submission as usual.</p></details></div>
+<div style="margin-top: 24px"><details><summary>Does it work with scanned test reports?</summary><p>Yes. DossierPilot reads test reports as scans or PDFs, including from several contract labs and in several languages. Every value taken over is sourced to file and page.</p></details><details><summary>Are acceptance criteria and rounding checked?</summary><p>Yes. For example, DossierPilot flags values that meet an acceptance criterion only after rounding. Calculations run deterministically without AI.</p></details><details><summary>Who decides on the changes?</summary><p>Your team. All changes appear as tracked changes in the Word document; no change is accepted without expert review and approval.</p></details><details><summary>Does DossierPilot also check the stability data already in the dossier?</summary><p>Yes. On every job the existing values are checked against the sources. Findings such as shifted rows or copied number series are listed in the change log.</p></details><details><summary>Do we need new software?</summary><p>No. DossierPilot runs in your Microsoft 365 – Teams, SharePoint, Word and Azure in an EU region. Your eCTD tool compiles the submission as usual.</p></details></div>
 </section>
 <section style="background: #E6F7F5">
 <div class="wrap" style="padding-top: 56px; padding-bottom: 64px; text-align: center">
@@ -239,8 +241,9 @@ details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+de
 <footer style="background: #0D1B2A">
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
 <span>DossierPilot – a product of Landau4Consulting GmbH · Grünwald, Germany · Microsoft Partner</span>
-<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/en.html" style="color: #A9B6C3">Home</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Imprint</a><a href="/datenschutz.html" style="color: #A9B6C3">Privacy</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Cookie settings</a></span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/en.html" style="color: #A9B6C3">Home</a><a href="/en/guide/" style="color: #A9B6C3">Guide</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Imprint</a><a href="/datenschutz.html" style="color: #A9B6C3">Privacy</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Cookie settings</a></span>
 </div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 22px;font-size:14px;color:#A9B6C3">Contact: <a href="tel:+4989693141100" style="color:#FFFFFF;text-decoration:none">+49 89 693 141 100</a> · <a href="mailto:info@landau4consulting.de" style="color:#FFFFFF;text-decoration:none">info@landau4consulting.de</a></div>
 </footer>
 <!-- Cookie-/Tracking-Einwilligung -->
 <div id="dp-consent" role="dialog" aria-live="polite" aria-label="Cookie settings" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">

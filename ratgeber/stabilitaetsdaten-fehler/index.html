@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- ChatGPT Ads Pixel (OpenAI) – lädt nur nach Einwilligung -->
+<script>
+(function (w, d) {
+  var KEY = 'dp_consent_ads';
+  function getConsent() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadPixel() {
+    if (w.oaiq) return;
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(w, d, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+    w.oaiq('init', { pixelId: 'B79khsevnYnTwcWmMLzxji' });
+  }
+  w.dpConsent = {
+    get: getConsent,
+    set: function (v) {
+      try { w.localStorage.setItem(KEY, v); } catch (e) {}
+      if (v === 'granted') loadPixel();
+    }
+  };
+  /* Conversion: Klick auf "Demo vereinbaren" / "Pilotprojekt besprechen" (Microsoft Bookings) */
+  w.dpTrackLead = function () {
+    if (getConsent() === 'granted' && w.oaiq) {
+      w.oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
+    }
+  };
+  if (getConsent() === 'granted') loadPixel();
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="bookings.cloud.microsoft"]');
+    if (a) w.dpTrackLead();
+  }, true);
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stabilitätsdaten in 3.2.P.8 aktualisieren: 5 häufige Fehler | DossierPilot</title>
+<meta name="description" content="Verschobene Zeilen, kopierte Zahlenreihen, Rundung: die 5 häufigsten Fehler beim Aktualisieren von Stabilitätsdaten in Modul 3 – mit Checkliste.">
+<link rel="canonical" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/">
+<link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/">
+<link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/">
+<link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/erreurs-donnees-stabilite/">
+<link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/">
+<meta property="og:title" content="Stabilitätsdaten in 3.2.P.8 aktualisieren: 5 häufige Fehler | DossierPilot">
+<meta property="og:description" content="Verschobene Zeilen, kopierte Zahlenreihen, Rundung: die 5 häufigsten Fehler beim Aktualisieren von Stabilitätsdaten in Modul 3 – mit Checkliste.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/">
+<meta property="og:site_name" content="DossierPilot">
+<meta property="og:image" content="https://dossierpilot.ai/og-dossierpilot-de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Stabilitätsdaten in 3.2.P.8 aktualisieren: die 5 häufigsten Fehler – und wie Sie sie vermeiden",
+  "description": "Verschobene Zeilen, kopierte Zahlenreihen, Rundung: die 5 häufigsten Fehler beim Aktualisieren von Stabilitätsdaten in Modul 3 – mit Checkliste.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "mainEntityOfPage": "https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/",
+  "image": "https://dossierpilot.ai/og-dossierpilot-de.jpg",
+  "author": {
+   "@type": "Person",
+   "name": "Nicole Schmierl",
+   "jobTitle": "Sales & Business Development",
+   "image": "https://dossierpilot.ai/ratgeber/nicole-schmierl.jpg",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Landau4Consulting GmbH",
+    "url": "https://l4c.ai"
+   }
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "DossierPilot",
+   "url": "https://dossierpilot.ai/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "DossierPilot",
+    "item": "https://dossierpilot.ai/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Ratgeber",
+    "item": "https://dossierpilot.ai/ratgeber/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Stabilitätsdaten: 5 häufige Fehler",
+    "item": "https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Welche Abschnitte betrifft ein Stabilitäts-Update?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Beim Fertigarzneimittel vor allem 3.2.P.8.3 (Stability data) und 3.2.P.8.1 (Stability summary and conclusions), beim Wirkstoff 3.2.S.7. Neue Daten können außerdem Aussagen betreffen, die an anderer Stelle im Dossier stehen."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Wie prüfe ich bestehende Stabilitätsdaten am schnellsten?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Vergleichen Sie Tabellenkopf (Chargen, Zeitpunkte, Bedingungen) und Zeilenbeschriftungen mit dem Prüfbericht, bevor Sie einzelne Werte prüfen. Viele Fehler entstehen nicht im Wert, sondern in der Zuordnung."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Kann KI Stabilitätsdaten zuverlässig übertragen?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Ja, wenn jeder Wert mit Datei und Seite belegt ist und Ihr Team jede Änderung vor der Freigabe prüft. Die fachliche Verantwortung bleibt immer beim RA-Team."
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/space-grotesk-latin-700-normal.woff2) format('woff2')}
+
+*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D1B2A;background:#FFFFFF}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif}
+summary{cursor:pointer}
+@media (max-width: 760px){
+h1{font-size:34px!important;line-height:1.15!important}
+h2{font-size:30px!important}
+header nav{display:none!important}
+section > div, section{padding-left:20px!important;padding-right:20px!important}
+}
+html{scroll-behavior:smooth}
+</style>
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.st-r{display:grid;grid-template-columns:110px 1.3fr 1.7fr;gap:16px;padding:14px 0;border-top:1px solid #E8EDF2;font-size:15.5px;line-height:1.5;color:#2A3A4A}
+.st-r.h{border-top:0;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#5A6B7B}
+.st-c{font-weight:700;color:#0B6E6E}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+.card{background:#FFFFFF;border:1px solid #DCE3EA;border-radius:14px;padding:22px}
+.card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;font-size:15px;line-height:1.55;color:#3B4B5B}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700}
+.dk{background:#182A3E;border-radius:14px;padding:20px}.dk p{margin:6px 0 0;font-size:15px;color:#C9D3DD}.dk .t{margin:0;font-weight:700;font-size:17px;color:#FFFFFF}
+.get{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:16.5px;color:#2A3A4A}.get li{display:flex;gap:12px}.get span{color:#0B6E6E;font-weight:700}
+details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+details{margin-top:12px}summary{font-weight:600;font-size:17px}details p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#3B4B5B}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.lang a{padding:4px 10px;border-radius:6px;color:#3B4B5B;text-decoration:none;font-weight:500;font-size:14px}.lang a[aria-current]{background:#0D1B2A;color:#FFFFFF;font-weight:600}
+@media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.st-r{grid-template-columns:1fr;gap:2px}.st-r.h{display:none}h1{font-size:34px!important}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
+</style>
+<style>.dd{position:relative;display:inline-block}.dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}.dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.14);padding:8px;min-width:280px}.dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}.dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}.mnav{display:none}@media (max-width:760px){.mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 20px 14px}.mnav a{padding:7px 12px;border-radius:999px;background:#F0FAF9;color:#0B6E6E;text-decoration:none;font-size:14px;font-weight:600}}</style>
+<style>
+.rw{max-width:760px;margin:0 auto;padding:0 24px}
+.art h2{margin:44px 0 0;font-size:27px;line-height:1.25}
+.art h3{margin:26px 0 0;font-size:19px}
+.art p,.art li{font-size:17.5px;line-height:1.75;color:#2A3A4A}
+.art p{margin:14px 0 0}
+.art ul{margin:12px 0 0;padding-left:22px}.art li{margin:6px 0}
+.art a{color:#0B6E6E}
+.rbox{margin:22px 0 0;padding:18px 20px;border-radius:12px;background:#F7F9FB;border:1px solid #E3E8EE}
+.rbox p{margin:6px 0 0;font-size:16px}.rbox b{color:#0B6E6E}
+.rnum{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700;margin-right:10px;font-size:16px;vertical-align:2px}
+.rchk{list-style:none;padding:0!important}.rchk li{display:flex;gap:10px}.rchk li:before{content:"☐";color:#0B6E6E;font-weight:700}
+.rcta{margin:48px 0 0;padding:28px;border-radius:16px;background:#0D1B2A;color:#FFFFFF}
+.rcta p{color:#C9D3DD!important;margin:10px 0 0}
+.rbtn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none!important;font-weight:700;font-size:15.5px}
+.rtoc{margin:28px 0 0;padding:18px 22px;border-radius:12px;border:1px solid #E3E8EE}
+.rtoc a{text-decoration:none}.rtoc li{font-size:16px!important;margin:4px 0}
+.rcard{display:block;padding:24px;border-radius:14px;border:1px solid #DCE3EA;background:#FFFFFF;text-decoration:none;color:#0D1B2A}
+.rcard:hover{border-color:#2EC4B6}
+@media (max-width:600px){.art h2{font-size:23px}h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">KI-Agent für CMC-Dossiers (Modul 3)</span></a>
+<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<span class="dd"><a href="/#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
+<a href="/#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
+<a href="/#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
+<a href="/#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<a href="/ratgeber/" style="color: #0B6E6E; text-decoration: none; font-weight: 700">Ratgeber</a>
+<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Demo vereinbaren</a>
+</nav>
+<span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/ratgeber/stabilitaetsdaten-fehler/" aria-current="page">DE</a><a href="/en/guide/stability-data-mistakes/">EN</a><a href="/fr/guide/erreurs-donnees-stabilite/">FR</a></span>
+</div>
+<div class="mnav" role="navigation" aria-label="Funktionen"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a><a href="/ratgeber/">Ratgeber</a></div>
+</header>
+<main>
+<article class="rw art" style="padding-top:28px;padding-bottom:72px">
+<nav aria-label="Breadcrumb" style="font-size:14px;color:#5A6B7B"><a href="/">DossierPilot</a> › <a href="/ratgeber/">Ratgeber</a> › Stabilitätsdaten</nav>
+<p style="margin:26px 0 0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">Ratgeber · Lifecycle-Pflege</p>
+<h1 style="margin:10px 0 0;font-size:40px;line-height:1.15;letter-spacing:-0.5px">Stabilitätsdaten in 3.2.P.8 aktualisieren: die 5 häufigsten Fehler – und wie Sie sie vermeiden</h1>
+<p style="margin:16px 0 0;font-size:15px;color:#5A6B7B">20. Dezember 2026 · Lesezeit ca. 7 Minuten · Nicole Schmierl, Sales &amp; Business Development</p>
+<p style="font-size:19px!important">Neue Stabilitätszeitpunkte gehören zum Alltag jedes RA-Teams: Die Labore liefern Prüfberichte, die Werte müssen in 3.2.P.8.3 übertragen und die Schlussfolgerungen in 3.2.P.8.1 geprüft werden. Das klingt nach Routine – genau deshalb schleichen sich Fehler ein. Und weil Stabilitätstabellen über Jahre fortgeschrieben werden, wandern alte Fehler oft unbemerkt von Version zu Version.</p>
+<p>Aus einem Pilotprojekt, in dem ein einziges Stabilitäts-Update mit 9 Prüfberichten aus 3 Laboren bearbeitet wurde, kennen wir die typischen Fehlerbilder: Dort kamen 10 Befunde in den bestehenden Daten ans Licht, 2 davon kritisch. Die fünf häufigsten Fehler – und wie Sie sie vermeiden:</p>
+<nav class="rtoc" aria-label="Inhalt"><ul style="margin:0;padding-left:18px"><li><a href="#f1">Verschobene Zeilen</a></li><li><a href="#f2">Kopierte Zahlenreihen</a></li><li><a href="#f3">Abweichende Spezifikationen</a></li><li><a href="#f4">Veraltete Aussagen in 3.2.P.8.1</a></li><li><a href="#f5">Grenzwerte und Rundung</a></li><li><a href="#checkliste">Checkliste zum Ausdrucken</a></li></ul></nav>
+<h2 id="f1"><span class="rnum">1</span>Verschobene Zeilen</h2>
+<p>Der Wert stimmt – nur steht er unter dem falschen Prüfparameter. Typisch ist eine Verschiebung um genau eine Zeile, etwa weil im Prüfbericht ein Parameter mehr oder weniger aufgeführt ist als in der Dossier-Tabelle oder weil beim Kopieren aus einer PDF-Tabelle verbundene Zellen verrutschen.</p><p>Gefährlich ist dieser Fehler, weil jede einzelne Zahl plausibel aussieht. Er fällt erst auf, wenn jemand die Zeilenbeschriftung im Dossier mit der im Bericht vergleicht.</p>
+<div class="rbox"><b>So vermeiden Sie ihn</b><p>Prüfen Sie zuerst die Struktur, dann die Werte: Stimmen Reihenfolge und Bezeichnung der Parameter mit dem Prüfbericht überein? Besonders nach dem Einfügen neuer Spalten lohnt ein Blick auf die erste und die letzte Zeile.</p></div>
+<h2 id="f2"><span class="rnum">2</span>Kopierte Zahlenreihen</h2>
+<p>Zwei Chargen haben über alle Zeitpunkte exakt dieselben Werte. Das ist bei echten Messdaten sehr unwahrscheinlich – und fast immer ein Kopierfehler: Die Spalte einer Charge wurde als Vorlage für die nächste genutzt und nicht vollständig überschrieben.</p>
+<div class="rbox"><b>So vermeiden Sie ihn</b><p>Vergleichen Sie die Chargennummern im Tabellenkopf mit dem Bericht und prüfen Sie, ob sich die Werte zwischen Chargen sinnvoll unterscheiden. Identische Reihen sollten immer eine Rückfrage auslösen.</p></div>
+<h2 id="f3"><span class="rnum">3</span>Abweichende Spezifikationen</h2>
+<p>Für denselben Prüfparameter stehen im Dossier unterschiedliche Akzeptanzkriterien – zum Beispiel in verschiedenen Stabilitätstabellen oder im Vergleich zur zugelassenen Spezifikation. Oft ist das die Spur einer früheren Spezifikationsänderung, die nicht überall nachgezogen wurde.</p>
+<div class="rbox"><b>So vermeiden Sie ihn</b><p>Gleichen Sie die Akzeptanzkriterien in den Stabilitätstabellen bei jedem Update mit der aktuell zugelassenen Spezifikation ab. Nach jeder Spezifikationsänderung gehört auch 3.2.P.8 auf die Prüfliste.</p></div>
+<h2 id="f4"><span class="rnum">4</span>Veraltete Aussagen in 3.2.P.8.1</h2>
+<p>Die Tabellen in 3.2.P.8.3 sind aktuell, aber die Zusammenfassung in 3.2.P.8.1 beschreibt noch den alten Datenstand: etwa „keine signifikanten Veränderungen“, obwohl die neuen Zeitpunkte einen Trend zeigen. Solche Widersprüche fallen Gutachtern auf – und führen zu Rückfragen.</p>
+<div class="rbox"><b>So vermeiden Sie ihn</b><p>Lesen Sie 3.2.P.8.1 nach jedem Update gegen die neuen Daten. Jede Aussage zu Trends, Laufzeit oder Lagerbedingungen sollte sich aus den aktuellen Tabellen ableiten lassen.</p></div>
+<h2 id="f5"><span class="rnum">5</span>Grenzwerte und Rundung</h2>
+<p>Ein Wert von 2,01 % bei einem Akzeptanzkriterium von ≤ 2,0 % ist nur nach Rundung konform. Ob und wie gerundet werden darf, legen Ihre Spezifikation und die zugrunde liegenden Vorgaben fest – entscheidend ist, dass die Regel bekannt ist und überall gleich angewendet wird. Werte knapp an der Grenze sollten deshalb nie unkommentiert übernommen werden.</p>
+<div class="rbox"><b>So vermeiden Sie ihn</b><p>Markieren Sie alle Werte, die nur nach Rundung konform sind, und lassen Sie sie bewusst fachlich bewerten. Halten Sie die Rundungsregel in Ihrer SOP fest.</p></div>
+<h2 id="checkliste">Checkliste für jedes Stabilitäts-Update</h2>
+<ul class="rchk"><li>Chargennummern, Zeitpunkte und Lagerbedingungen im Tabellenkopf mit dem Bericht abgeglichen</li><li>Reihenfolge und Bezeichnung der Prüfparameter geprüft (keine verschobenen Zeilen)</li><li>Keine identischen Zahlenreihen bei verschiedenen Chargen</li><li>Akzeptanzkriterien entsprechen der aktuell zugelassenen Spezifikation</li><li>Werte an der Grenze bzw. nur nach Rundung konform markiert und bewertet</li><li>Aussagen in 3.2.P.8.1 passen zu den neuen Daten</li><li>Bei Wirkstoffdaten: 3.2.S.7 nach denselben Punkten geprüft</li><li>Jede Änderung mit Quelle (Bericht, Seite) dokumentiert</li></ul>
+<h2>Wie DossierPilot dabei hilft</h2>
+<p>DossierPilot überträgt neue Werte aus den Prüfberichten direkt in Ihr Word-Dokument – mit Änderungsverfolgung und Quelle für jeden Wert. Dabei prüft der Agent die bestehenden Daten mit und hält alle Änderungen und Befunde in einem Änderungsprotokoll fest, etwa verschobene Zeilen, kopierte Zahlenreihen oder Werte, die nur nach Rundung konform sind. Ihr Team prüft und gibt frei.</p>
+<div class="rcta">
+<h2 style="margin:0;font-size:24px;color:#FFFFFF">Ihr nächstes Stabilitäts-Update als Pilotprojekt</h2>
+<p>Wir aktualisieren einen Abschnitt 3.2.P.8.3 mit Ihren echten Prüfberichten – inklusive Änderungsprotokoll mit allen Befunden.</p>
+<div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="rbtn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="background:#2EC4B6;color:#0D1B2A">Demo vereinbaren</a><a class="rbtn" href="/stabilitaetsdaten/" style="background:transparent;border:1px solid #5A6B7B;color:#FFFFFF">So funktioniert das Stabilitäts-Update</a></div>
+</div>
+<h2>Häufige Fragen</h2>
+<h3>Welche Abschnitte betrifft ein Stabilitäts-Update?</h3><p>Beim Fertigarzneimittel vor allem 3.2.P.8.3 (Stability data) und 3.2.P.8.1 (Stability summary and conclusions), beim Wirkstoff 3.2.S.7. Neue Daten können außerdem Aussagen betreffen, die an anderer Stelle im Dossier stehen.</p><h3>Wie prüfe ich bestehende Stabilitätsdaten am schnellsten?</h3><p>Vergleichen Sie Tabellenkopf (Chargen, Zeitpunkte, Bedingungen) und Zeilenbeschriftungen mit dem Prüfbericht, bevor Sie einzelne Werte prüfen. Viele Fehler entstehen nicht im Wert, sondern in der Zuordnung.</p><h3>Kann KI Stabilitätsdaten zuverlässig übertragen?</h3><p>Ja, wenn jeder Wert mit Datei und Seite belegt ist und Ihr Team jede Änderung vor der Freigabe prüft. Die fachliche Verantwortung bleibt immer beim RA-Team.</p>
+<aside aria-label="Über die Autorin" style="margin:48px 0 0;padding:22px;border-radius:14px;border:1px solid #E3E8EE;display:flex;gap:18px;align-items:center">
+<img src="/ratgeber/nicole-schmierl.jpg" alt="Nicole Schmierl" width="88" height="88" style="width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 88px">
+<div><p style="margin:0;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">Über die Autorin</p>
+<p style="margin:4px 0 0;font-size:18px!important;font-weight:700;color:#0D1B2A">Nicole Schmierl</p>
+<p style="margin:2px 0 0;font-size:15.5px!important;color:#4A5A6A">Sales &amp; Business Development bei der <a href="https://l4c.ai">Landau4Consulting GmbH</a>, dem Unternehmen hinter DossierPilot.</p></div>
+</aside>
+</article>
+</main>
+<footer style="background: #0D1B2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
+<span>DossierPilot – ein Produkt der Landau4Consulting GmbH · Grünwald · Microsoft-Partner</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/" style="color: #A9B6C3">Startseite</a><a href="/ratgeber/" style="color: #A9B6C3">Ratgeber</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Impressum</a><a href="/datenschutz.html" style="color: #A9B6C3">Datenschutz</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Cookie-Einstellungen</a></span>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 22px;font-size:14px;color:#A9B6C3">Kontakt: <a href="tel:+4989693141100" style="color:#FFFFFF;text-decoration:none">+49 89 693 141 100</a> · <a href="mailto:info@landau4consulting.de" style="color:#FFFFFF;text-decoration:none">info@landau4consulting.de</a></div>
+</footer>
+<!-- Cookie-/Tracking-Einwilligung -->
+<div id="dp-consent" role="dialog" aria-live="polite" aria-label="Cookie-Einstellungen" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">
+<p style="margin:0 0 14px;color:#FFFFFF;">Wir möchten messen, ob Besucher über unsere Anzeigen in ChatGPT zu uns finden. Dafür nutzen wir mit Ihrer Einwilligung das Mess-Pixel von OpenAI. Mehr in der <a href="/datenschutz.html" style="color:#2EC4B6;">Datenschutzerklärung</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+<button type="button" onclick="dpConsentChoice('granted')" style="background:#2EC4B6;color:#0D1B2A;border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700;">Akzeptieren</button>
+<button type="button" onclick="dpConsentChoice('denied')" style="background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:10px 18px;cursor:pointer;font:inherit;font-weight:600;">Ablehnen</button>
+</div>
+</div>
+<script>
+function dpShowConsent() { var el = document.getElementById('dp-consent'); if (el) el.style.display = 'block'; }
+function dpConsentChoice(v) {
+  if (window.dpConsent) window.dpConsent.set(v);
+  var el = document.getElementById('dp-consent'); if (el) el.style.display = 'none';
+  if (v === 'denied') { try { if (window.oaiq) location.reload(); } catch (e) {} }
+}
+(function () { if (!window.dpConsent || !window.dpConsent.get()) dpShowConsent(); })();
+</script>
+</body>
+</html>

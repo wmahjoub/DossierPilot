@@ -201,33 +201,71 @@ html{scroll-behavior:smooth}
 <body>
 <div style="width: 100%; background: #FFFFFF">
 
-<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0D1B2A">
-<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">Agent IA pour les dossiers CMC (Module 3)</span></span>
-</a>
-<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="#entscheider" style="color: #3B4B5B; text-decoration: none">Bénéfices</a>
-<span class="dd"><a href="#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Fonctions ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></span></span></span>
-<a href="#ablauf" style="color: #3B4B5B; text-decoration: none">Fonctionnement</a>
-<a href="#sicherheit" style="color: #3B4B5B; text-decoration: none">Sécurité</a>
-<a href="#zusammenarbeit" style="color: #3B4B5B; text-decoration: none">Collaboration</a>
-<a href="#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2; position: sticky; top: 0; z-index: 40">
+<style>
+.hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+.hd nav>a,.hd nav .dd>a{color:#3B4B5B;text-decoration:none}
+.hd .rt{display:flex;align-items:center;gap:14px}
+.hd .lg a{padding:3px 8px;border-radius:6px;color:#5A6B7B;text-decoration:none;font-size:13px;font-weight:600}
+.hd .lg a[aria-current]{background:#EEF2F6;color:#0D1B2A}
+.hd .cta{padding:10px 18px;border-radius:9px;background:#0D1B2A;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap}
+@media (max-width:900px){.hd nav{display:none}.hd{padding:12px 16px;gap:10px}.hd .rt{gap:8px}.hd .cta{padding:8px 12px;font-size:13.5px}.hd .lg a{padding:3px 5px}}
+@media (max-width:520px){.hd .cta .l{display:none}.hd .cta .s{display:inline!important}}
+</style>
+<div class="hd">
+<a href="#top" style="text-decoration:none;color:#0D1B2A;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;letter-spacing:-0.5px">Dossier<span style="color:#0B6E6E">Pilot</span></a>
+<nav aria-label="Navigation">
+<span class="dd"><a href="#agenten" aria-haspopup="true">Fonctions ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></span></span></span>
+<a href="#ablauf">Fonctionnement</a>
+<a href="#sicherheit">Sécurité</a>
+<a href="#faq">FAQ</a>
+<a href="/fr/guide/">Guide</a>
 </nav>
-<span style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px" aria-label="Langue">
-<a href="./" style="padding: 4px 10px; border-radius: 6px; color: #3B4B5B; text-decoration: none; font-weight: 500; font-size: 14px">DE</a>
-<a href="fr.html" aria-current="page" style="padding: 4px 10px; border-radius: 6px; background: #0D1B2A; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px">FR</a>
-<a href="en.html" style="padding: 4px 10px; border-radius: 6px; color: #3B4B5B; text-decoration: none; font-weight: 500; font-size: 14px">EN</a>
-</span>
+<div class="rt">
+<span class="lg"><a href="./">DE</a><a href="fr.html" aria-current="page">FR</a><a href="en.html">EN</a></span>
+<a class="cta" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener"><span class="l">Demander une démo</span><span class="s" style="display:none">Démo</span></a>
+</div>
 </div>
 <div class="mnav" role="navigation" aria-label="Fonctions"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></div>
 </header>
 
 <section id="top" style="background: #F7F9FB">
 <style>
-.h2c{max-width:1200px;margin:0 auto;padding:64px 32px 56px;display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
-.h2c .chip{display:flex;width:fit-content;margin-bottom:22px;letter-spacing:0;line-height:1.3;font-family:Inter,system-ui,sans-serif;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:#FFFFFF;border:1px solid #DCE3EA;font-size:13.5px;font-weight:600;color:#0B6E6E}
-.tw{background:#FFFFFF;border:1px solid #E0E0E0;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(13,27,42,.16);font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,sans-serif;font-size:14px;color:#242424}
+.ha{max-width:900px;margin:0 auto;padding:72px 32px 64px;text-align:center}
+.ha .pr{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0;padding:0;list-style:none}
+.ha .pr li{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #E3E8EE;color:#6A7987;font-size:15px}
+.ha .pr li span{color:#C0392B;font-weight:700}
+.ha .ar{margin:22px auto 18px;width:2px;height:34px;background:linear-gradient(#C9D3DD,#2EC4B6)}
+.ha .kk{display:block;margin-bottom:14px;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E}
+@media (max-width:760px){.ha{padding:44px 20px 48px}.ha h1{font-size:38px!important}.ha .pr li{font-size:14px}}
+</style>
+<div class="ha">
+<p style="margin:0 0 14px;font-size:15px;font-weight:600;color:#6A7987">Aujourd’hui dans beaucoup d’équipes réglementaires :</p>
+<ul class="pr"><li><span>✕</span>Recopier des valeurs depuis des PDF et des scans</li><li><span>✕</span>Mettre à jour les tableaux à la main</li><li><span>✕</span>Découvrir les erreurs à la demande de l’autorité</li></ul>
+<div class="ar" aria-hidden="true"></div>
+<h1 style="margin: 0; font-size: 56px; line-height: 1.08; letter-spacing: -1px"><span class="kk">IA pour les affaires réglementaires · Automatisation de la documentation CMC</span>Votre Module&nbsp;3. Toujours à jour.<br><span style="color:#0B6E6E">Chaque valeur tracée.</span></h1>
+<p style="margin: 22px auto 0; font-size: 19px; line-height: 1.6; color: #3B4B5B; max-width: 640px">DossierPilot intègre les modifications post-AMM et rédige de nouvelles sections – directement dans vos documents Word, avec une source pour chaque valeur.</p>
+<div style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 15px 28px; border-radius: 10px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700; font-size: 16px">Demander une démo</a>
+<a href="#beispiel" style="padding: 15px 28px; border-radius: 10px; background: #FFFFFF; border: 1px solid #C9D3DD; color: #0D1B2A; text-decoration: none; font-weight: 600; font-size: 16px">Voir un exemple</a>
+</div>
+<p style="margin: 20px 0 0; display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #0D1B2A"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Vos données restent dans votre Microsoft 365</p>
+</div>
+</section>
+
+<section aria-label="Chiffres clés" style="background: #0D1B2A">
+<style>.kp{max-width:1200px;margin:0 auto;padding:26px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kp p{margin:0}.kp b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#2EC4B6}.kp span{font-size:14px;color:#C9D3DD}@media (max-width:760px){.kp{grid-template-columns:1fr 1fr}}</style>
+<div class="kp">
+<p><b>4 min</b><span>au lieu de 3 h par mise à jour de stabilité</span></p>
+<p><b>~80 %</b><span>d’effort en moins, vérification comprise</span></p>
+<p><b>100 %</b><span>des valeurs sourcées (fichier et page)</span></p>
+<p><b>0</b><span>modification sans votre validation</span></p>
+</div>
+</section>
+
+<section aria-labelledby="teams-h" style="background: #FFFFFF">
+<style>.tw{background:#FFFFFF;border:1px solid #E0E0E0;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(13,27,42,.16);font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,sans-serif;font-size:14px;color:#242424}
 .tw-top{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #E0E0E0}
 .tw-msgs{background:#F5F5F5;padding:18px;display:flex;flex-direction:column;gap:14px}
 .tw-me{align-self:flex-end;max-width:84%;background:#E8EBFA;border-radius:6px;padding:10px 14px;line-height:1.5}
@@ -237,44 +275,33 @@ html{scroll-behavior:smooth}
 .tw-f{display:flex;gap:10px;align-items:flex-start;padding:3px 0;font-size:13px}
 .tw-k{flex:0 0 auto;padding:1px 8px;border-radius:10px;background:#FDE7E9;color:#A4262C;font-size:12px;font-weight:600}
 .tw-m{flex:0 0 auto;padding:1px 8px;border-radius:10px;background:#FFF4CE;color:#8A6116;font-size:12px;font-weight:600}
-.kp{max-width:1200px;margin:0 auto;padding:26px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kp p{margin:0}.kp b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;color:#2EC4B6}.kp span{font-size:14px;color:#C9D3DD}
-@media (max-width:900px){.h2c{grid-template-columns:1fr;gap:36px;padding:40px 20px}.h2c h1{font-size:38px!important}}
-@media (max-width:760px){.kp{grid-template-columns:1fr 1fr}}
+.tw-f span:last-child{overflow-wrap:anywhere}
+.tw-btn{display:inline-block;padding:4px 10px;border-radius:4px;border:1px solid #C7C7C7;background:#FFFFFF;font-size:12.5px;color:#424242}.tw-btn.on{border-color:#5B5FC7;background:#E8EBFA;color:#3B3FA8;font-weight:600}.tw-ok{flex:0 0 auto;padding:1px 8px;border-radius:10px;background:#E1EFFE;color:#185ABD;font-size:12px;font-weight:600}
+.sh{max-width:1100px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center}
+@media (max-width:900px){.sh{grid-template-columns:1fr;gap:28px;padding:44px 20px}}
 </style>
-<div class="h2c">
+<div class="sh">
 <div>
-<h1 style="margin: 0; font-size: 54px; line-height: 1.08; letter-spacing: -1px"><span class="chip"><img src="dossierpilot-roboter-icon.png" alt="" width="26" height="26" style="width:26px;height:26px">IA pour les affaires réglementaires · Automatisation de la documentation CMC</span>Votre Module 3.<br>Toujours à jour.<br><span style="color:#0B6E6E">Chaque valeur tracée.</span></h1>
-<p style="margin: 22px 0 0; font-size: 19px; line-height: 1.6; color: #3B4B5B; max-width: 520px">DossierPilot intègre les modifications post-AMM directement dans vos documents du Module 3 – en suivi des modifications dans Word, avec une source pour chaque valeur.</p>
-<div style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px">
-<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 15px 28px; border-radius: 10px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700; font-size: 16px">Demander une démo</a>
-<a href="#beispiel" style="padding: 15px 28px; border-radius: 10px; background: #FFFFFF; border: 1px solid #C9D3DD; color: #0D1B2A; text-decoration: none; font-weight: 600; font-size: 16px">Voir un exemple</a>
+<p style="margin:0;color:#0B6E6E;font-weight:700;font-size:14px;letter-spacing:1px;text-transform:uppercase">À quoi cela ressemble</p>
+<h2 id="teams-h" style="margin:10px 0 0;font-size:34px;line-height:1.2">Votre agent IA dans Microsoft Teams</h2>
+<p style="margin:14px 0 0;font-size:17px;line-height:1.65;color:#3B4B5B">Vous choisissez de créer une nouvelle section ou de mettre à jour une section existante, puis vous téléversez le modèle ou le document Word et les sources PDF. DossierPilot fait le reste en arrière-plan : vous recevez le document Word finalisé et un journal des modifications avec toutes les modifications, constats et sources.</p>
 </div>
-<p style="margin: 22px 0 0; display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #0D1B2A"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B6E6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Vos données restent dans votre Microsoft 365</p>
-</div>
-<div class="tw">
-<div class="tw-top"><img src="dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><strong style="font-size:15px">DossierPilot</strong><span style="padding:0 5px;border-radius:3px;background:#EBEBEB;font-size:11px">App</span><span style="margin-left:auto;font-size:12px;color:#8A8886">Microsoft Teams · Exemple</span></div>
+<div class="tw" aria-label="Microsoft Teams · Exemple">
+<div class="tw-top"><img src="/dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><strong style="font-size:15px">DossierPilot</strong><span style="padding:0 5px;border-radius:3px;background:#EBEBEB;font-size:11px">App</span><span style="margin-left:auto;font-size:12px;color:#8A8886">Microsoft Teams · Exemple</span></div>
 <div class="tw-msgs">
-<div class="tw-me">Données de stabilité 36 mois pour le produit X – rapports d’analyse en pièce jointe.<div><span class="tw-file">📄 Rapport_C_36M.pdf</span><span class="tw-file">📄 + 8 autres</span></div></div>
-<div class="tw-bot"><img src="dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><div><span style="font-size:12px;color:#616161"><strong style="color:#242424">DossierPilot</strong> · 10:11</span><br>Terminé. 3.2.P.8.3 est mis à jour en suivi des modifications. <strong>10 constats</strong> dans les données existantes, dont 2 critiques :
+<div class="tw-bot"><img src="/dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><div>Souhaitez-vous créer une <strong>nouvelle section</strong> à partir d’un modèle vierge ou mettre à jour une <strong>section existante</strong> ?<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tw-btn">Créer une section</span><span class="tw-btn on">Mettre à jour l’existante</span></div></div></div>
+<div class="tw-bot"><img src="/dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><div>Quelle section ?<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px"><span class="tw-btn">3.2.S.7</span><span class="tw-btn">3.2.P.5.1</span><span class="tw-btn on">3.2.P.8.3</span><span class="tw-btn">Autres …</span></div></div></div>
+<div class="tw-bot"><img src="/dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><div>Veuillez téléverser le document Word actuel et les rapports d’analyse (PDF).</div></div>
+<div class="tw-me"><span class="tw-file">📝 3.2.P.8.3.docx</span><span class="tw-file">📄 Rapport_C_36M.pdf</span><span class="tw-file">📄 + 8 autres</span></div>
+<div class="tw-bot"><img src="/dossierpilot-roboter-icon.png" alt="" width="28" height="28" style="width:28px;height:28px;object-fit:contain;flex:0 0 28px"><div><span style="font-size:12px;color:#616161"><strong style="color:#242424">DossierPilot</strong> · quelques minutes plus tard</span><br>Terminé. J’ai mis à jour la section en arrière-plan – voici vos deux documents :
 <div style="margin-top:8px;border:1px solid #E0E0E0;border-radius:6px;padding:8px 12px">
-<div class="tw-f"><span class="tw-k">Critique</span><span>Lignes décalées d’une ligne par rapport à la source</span></div>
-<div class="tw-f"><span class="tw-k">Critique</span><span>Dosage : série de données attribuée à un autre lot</span></div>
-<div class="tw-f"><span class="tw-m">Mineur</span><span>2,01 % pour ≤ 2,0 % : conforme seulement après arrondi</span></div>
+<div class="tw-f"><span class="tw-ok">Word</span><span><strong>3.2.P.8.3_mis_a_jour.docx</strong> – en suivi des modifications</span></div>
+<div class="tw-f"><span class="tw-ok">Word</span><span><strong>Journal_des_modifications.docx</strong> – toutes les modifications et constats avec leur source</span></div>
 </div>
-<div><span class="tw-file">📝 3.2.P.8.3_MAJ.docx</span><span class="tw-file">📊 Constats.xlsx</span></div>
-<div style="margin-top:10px"><span style="display:inline-block;padding:6px 14px;border-radius:4px;font-size:13px;font-weight:600;background:#5B5FC7;color:#FFFFFF">Envoyer pour validation</span></div>
+<div style="margin-top:10px"><span style="display:inline-block;padding:6px 14px;border-radius:4px;font-size:13px;font-weight:600;background:#5B5FC7;color:#FFFFFF">Ouvrir pour vérification</span></div>
 </div></div>
 </div>
 </div>
-</div>
-</section>
-
-<section aria-label="Chiffres clés" style="background: #0D1B2A">
-<div class="kp">
-<p><b>4 min</b><span>au lieu de 3 h par mise à jour de stabilité</span></p>
-<p><b>~80 %</b><span>d’effort en moins, vérification comprise</span></p>
-<p><b>100 %</b><span>des valeurs sourcées (fichier et page)</span></p>
-<p><b>0</b><span>modification sans votre validation</span></p>
 </div>
 </section>
 
@@ -287,7 +314,7 @@ html{scroll-behavior:smooth}
 <span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #E6F7F5; color: #0B6E6E; font-size: 13px; font-weight: 700">Pour les produits autorisés</span>
 <h3 style="margin: 16px 0 8px; font-size: 28px">Gestion du cycle de vie</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3B4B5B">Met à jour les documents du Module 3 autorisés : données de stabilité, changements de spécifications, changements de fabricant, variations de type IA/IB/II.</p>
-<ul style="margin: 20px 0 0; padding: 0 0 0 20px; font-size: 16px; line-height: 1.9; color: #2A3A4A"><li>Tableaux avec suivi des modifications dans Word</li><li>Liste des constats sur les données historiques (critique / majeur / mineur)</li><li>Propositions de texte pour 3.2.P.8.1</li></ul>
+<ul style="margin: 20px 0 0; padding: 0 0 0 20px; font-size: 16px; line-height: 1.9; color: #2A3A4A"><li>Tableaux avec suivi des modifications dans Word</li><li>Journal des modifications avec constats sur les données historiques (critique / majeur / mineur)</li><li>Propositions de texte pour 3.2.P.8.1</li></ul>
 <a href="/fr/donnees-stabilite/" style="display:inline-block;margin-top:18px;font-weight:700;font-size:16px">Mettre à jour les données de stabilité →</a>
 </div>
 <div style="flex: 1 1 460px; min-width: 0; background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 18px; padding: 36px">
@@ -338,7 +365,7 @@ html{scroll-behavior:smooth}
 </div>
 <p style="margin: 12px 0 0; font-size: 13px; color: #4A5A6A">Source : rapport C, p. 1</p>
 <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #E8EDF2">
-<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; color: #0D1B2A">Liste des constats · <span style="color: #9A3412">3 constats à vérifier</span></p>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 700; color: #0D1B2A">Journal des modifications · <span style="color: #9A3412">3 constats à vérifier</span></p>
 <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.4">
 <div style="display: flex; gap: 10px; align-items: flex-start"><span style="flex: 0 0 auto; padding: 2px 8px; border-radius: 5px; background: #FDE2E2; color: #9B1C1C; font-size: 12px; font-weight: 700">Critique</span><span>Lignes décalées d’une ligne par rapport à la source</span></div>
 <div style="display: flex; gap: 10px; align-items: flex-start"><span style="flex: 0 0 auto; padding: 2px 8px; border-radius: 5px; background: #FDE2E2; color: #9B1C1C; font-size: 12px; font-weight: 700">Critique</span><span>Teneur (dosage) : série de données attribuée à un autre lot</span></div>
@@ -380,7 +407,7 @@ html{scroll-behavior:smooth}
 <div class="wf-panels" style="margin-top: 36px">
 <div class="wf-p wf-pu"><div style="max-width: 900px; margin: 0 auto">
 <p style="margin: 0 auto 12px; width: fit-content; padding: 5px 14px; border-radius: 999px; background: #EEF2F6; color: #4A5A6A; font-size: 13px; font-weight: 700">1 · Entrée</p>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Votre demande</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">E-mail ou Teams</p></div><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Rapports d’analyse</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">Scan ou PDF</p></div><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Votre dossier autorisé</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">Word dans SharePoint</p></div></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Votre demande</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">dans le chat Teams</p></div><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Rapports d’analyse</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">Scan ou PDF</p></div><div style="background: #F7F9FB; border: 1.5px solid #DCE3EA; border-radius: 14px; padding: 16px 12px; text-align: center"><p style="margin: 0; font-size: 16px; font-weight: 700; color: #0D1B2A">Votre dossier autorisé</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6B7B">Word dans SharePoint</p></div></div>
 <div aria-hidden="true" style="position: relative; height: 48px"><div style="position: absolute; left: 16.66%; top: 0px; width: 2px; height: 22px; margin-left: -1px; background: #9AA8B8"></div><div style="position: absolute; left: 50%; top: 0px; width: 2px; height: 22px; margin-left: -1px; background: #9AA8B8"></div><div style="position: absolute; left: 83.33%; top: 0px; width: 2px; height: 22px; margin-left: -1px; background: #9AA8B8"></div><div style="position: absolute; left: 16.66%; width: 66.67%; top: 21px; height: 2px; background: #9AA8B8"></div><div style="position: absolute; left: 50%; top: 22px; width: 2px; height: 18px; margin-left: -1px; background: #9AA8B8"></div><div style="position: absolute; left: 50%; bottom: 0; margin-left: -7px; width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 9px solid #9AA8B8"></div></div>
 <p style="margin: 0 auto 12px; width: fit-content; padding: 5px 14px; border-radius: 999px; background: #E6F7F5; color: #0B6E6E; font-size: 13px; font-weight: 700">2 · DossierPilot travaille</p>
 <div style="max-width: 520px; margin: 0 auto; background: #FFFFFF; border: 2px solid #2EC4B6; border-radius: 16px; padding: 20px 24px">
@@ -486,7 +513,7 @@ html{scroll-behavior:smooth}
 <a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="margin-top: 18px; display: inline-block; padding: 13px 22px; border-radius: 10px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700; font-size: 16px">Parler d’un projet pilote</a>
 </div>
 </div>
-<ol style="flex: 1 1 460px; min-width: 0; margin: 0; padding: 0; list-style: none"><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">1</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Premier échange</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">30 minutes : votre dossier, vos laboratoires, vos objectifs.</p></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">2</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Choisir la section pilote</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Une section qui vous donne du travail en ce moment.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E6F7F5; color: #0B6E6E; border: 1px solid #BFE8E3; font-size: 14px; font-weight: 600">Gestion du cycle de vie : 3.2.P.8.3 Stabilité</span><span style="padding: 5px 12px; border-radius: 8px; background: #E6F7F5; color: #0B6E6E; border: 1px solid #BFE8E3; font-size: 14px; font-weight: 600">Rédaction du dossier : 3.2.P.3.5 Validation du procédé</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">3</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Projet pilote avec vos documents</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">DossierPilot traite la section avec vos vrais rapports et votre modèle Word.</p></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">4</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Vérifier le résultat ensemble</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Word avec suivi des modifications, liste des constats et une source pour chaque valeur.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E3F6EC; color: #166534; border: 1px solid #B7E4C7; font-size: 14px; font-weight: 600">Convaincu : on continue</span><span style="padding: 5px 12px; border-radius: 8px; background: #FDE7E9; color: #A4262C; border: 1px solid #F5C2C7; font-size: 14px; font-weight: 600">Pas adapté : stop</span><span style="font-size: 14px; font-style: italic; color: #6B7C8D">Sans engagement.</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">5</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Offre pour votre dossier</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Adaptée à vos produits et à vos sections.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E3F6EC; color: #166534; border: 1px solid #B7E4C7; font-size: 14px; font-weight: 600">Acceptée : installation</span><span style="padding: 5px 12px; border-radius: 8px; background: #FDE7E9; color: #A4262C; border: 1px solid #F5C2C7; font-size: 14px; font-weight: 600">Refusée : stop</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 0px"><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #0D1B2A; color: #2EC4B6; border: 2px solid #0D1B2A; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">6</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Installation et démarrage</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Dans votre propre environnement Microsoft 365, avec formation et accompagnement par L4C.</p></div></li></ol>
+<ol style="flex: 1 1 460px; min-width: 0; margin: 0; padding: 0; list-style: none"><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">1</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Premier échange</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">30 minutes : votre dossier, vos laboratoires, vos objectifs.</p></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">2</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Choisir la section pilote</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Une section qui vous donne du travail en ce moment.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E6F7F5; color: #0B6E6E; border: 1px solid #BFE8E3; font-size: 14px; font-weight: 600">Gestion du cycle de vie : 3.2.P.8.3 Stabilité</span><span style="padding: 5px 12px; border-radius: 8px; background: #E6F7F5; color: #0B6E6E; border: 1px solid #BFE8E3; font-size: 14px; font-weight: 600">Rédaction du dossier : 3.2.P.3.5 Validation du procédé</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">3</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Projet pilote avec vos documents</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">DossierPilot traite la section avec vos vrais rapports et votre modèle Word.</p></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">4</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Vérifier le résultat ensemble</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Word avec suivi des modifications et journal des modifications avec constats – une source pour chaque valeur.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E3F6EC; color: #166534; border: 1px solid #B7E4C7; font-size: 14px; font-weight: 600">Convaincu : on continue</span><span style="padding: 5px 12px; border-radius: 8px; background: #FDE7E9; color: #A4262C; border: 1px solid #F5C2C7; font-size: 14px; font-weight: 600">Pas adapté : stop</span><span style="font-size: 14px; font-style: italic; color: #6B7C8D">Sans engagement.</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 28px"><span aria-hidden="true" style="position: absolute; left: 19px; top: 44px; bottom: -4px; width: 2px; background: #DCE3EA"></span><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #E6F7F5; color: #0B6E6E; border: 2px solid #7FD1C8; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">5</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Offre pour votre dossier</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Adaptée à vos produits et à vos sections.</p><div style="margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="padding: 5px 12px; border-radius: 8px; background: #E3F6EC; color: #166534; border: 1px solid #B7E4C7; font-size: 14px; font-weight: 600">Acceptée : installation</span><span style="padding: 5px 12px; border-radius: 8px; background: #FDE7E9; color: #A4262C; border: 1px solid #F5C2C7; font-size: 14px; font-weight: 600">Refusée : stop</span></div></div></li><li style="position: relative; display: flex; gap: 18px; padding-bottom: 0px"><span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #0D1B2A; color: #2EC4B6; border: 2px solid #0D1B2A; display: flex; align-items: center; justify-content: center; font-weight: 700; position: relative; z-index: 1">6</span><div style="min-width: 0; padding-top: 7px"><h3 style="margin: 0; font-size: 19px">Installation et démarrage</h3><p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #4A5A6A">Dans votre propre environnement Microsoft 365, avec formation et accompagnement par L4C.</p></div></li></ol>
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 64px">
 <p style="margin: 0 0 12px; font-size: 15px; font-weight: 700; color: #0D1B2A">Logiciel et accompagnement – inclus :</p>
@@ -523,14 +550,16 @@ html{scroll-behavior:smooth}
 <h2 id="kontakt-h" style="margin: 0; font-size: 42px">Voyez votre propre dossier mis à jour.</h2>
 <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.6; color: #2A3A4A">Démo de 30 minutes avec une mise à jour de stabilité anonymisée – ou directement avec vos documents.</p>
 <a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="margin-top: 28px; display: inline-block; padding: 16px 30px; border-radius: 10px; background: #0D1B2A; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px">Demander une démo</a>
+<p style="margin: 22px 0 0; font-size: 16px; color: #2A3A4A">Vous préférez un contact direct ? Appelez-nous au <a href="tel:+4989693141100" style="color:#0B6E6E;font-weight:700;text-decoration:none">+49 89 693 141 100</a> ou écrivez à <a href="mailto:info@landau4consulting.de" style="color:#0B6E6E;font-weight:700;text-decoration:none">info@landau4consulting.de</a>.</p>
 </div>
 </section>
 
 <footer style="background: #0D1B2A">
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
-<span><a href="/fr/donnees-stabilite/" style="color:#A9B6C3">Données de stabilité</a> · <a href="/fr/redaction-cmc/" style="color:#A9B6C3">Rédaction CMC</a> · DossierPilot – un produit de Landau4Consulting GmbH · Grünwald (Allemagne) · Partenaire Microsoft</span>
+<span><a href="/fr/donnees-stabilite/" style="color:#A9B6C3">Données de stabilité</a> · <a href="/fr/redaction-cmc/" style="color:#A9B6C3">Rédaction CMC</a> · <a href="/fr/guide/" style="color:#A9B6C3">Guide</a> · DossierPilot – un produit de Landau4Consulting GmbH · Grünwald (Allemagne) · Partenaire Microsoft</span>
 <span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="impressum.html" style="color: #A9B6C3">Mentions légales</a><a href="datenschutz.html" style="color: #A9B6C3">Confidentialité</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Paramètres des cookies</a></span>
 </div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 22px;font-size:14px;color:#A9B6C3">Contact: <a href="tel:+4989693141100" style="color:#FFFFFF;text-decoration:none">+49 89 693 141 100</a> · <a href="mailto:info@landau4consulting.de" style="color:#FFFFFF;text-decoration:none">info@landau4consulting.de</a></div>
 </footer>
 
 </div>

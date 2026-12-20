@@ -83,6 +83,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/stability-data/"/>
   </url>
   <url>
+    <loc>https://dossierpilot.ai/ratgeber/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://dossierpilot.ai/en/guide/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://dossierpilot.ai/fr/guide/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/erreurs-donnees-stabilite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+  </url>
+  <url>
+    <loc>https://dossierpilot.ai/en/guide/stability-data-mistakes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/erreurs-donnees-stabilite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+  </url>
+  <url>
+    <loc>https://dossierpilot.ai/fr/guide/erreurs-donnees-stabilite/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-fehler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/erreurs-donnees-stabilite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/stability-data-mistakes/"/>
+  </url>
+  <url>
     <loc>https://dossierpilot.ai/impressum.html</loc>
     <priority>0.2</priority>
   </url>

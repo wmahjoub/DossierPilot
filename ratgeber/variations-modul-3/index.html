@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- ChatGPT Ads Pixel (OpenAI) – lädt nur nach Einwilligung -->
+<script>
+(function (w, d) {
+  var KEY = 'dp_consent_ads';
+  function getConsent() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadPixel() {
+    if (w.oaiq) return;
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(w, d, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+    w.oaiq('init', { pixelId: 'B79khsevnYnTwcWmMLzxji' });
+  }
+  w.dpConsent = {
+    get: getConsent,
+    set: function (v) {
+      try { w.localStorage.setItem(KEY, v); } catch (e) {}
+      if (v === 'granted') loadPixel();
+    }
+  };
+  /* Conversion: Klick auf "Demo vereinbaren" / "Pilotprojekt besprechen" (Microsoft Bookings) */
+  w.dpTrackLead = function () {
+    if (getConsent() === 'granted' && w.oaiq) {
+      w.oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
+    }
+  };
+  if (getConsent() === 'granted') loadPixel();
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="bookings.cloud.microsoft"]');
+    if (a) w.dpTrackLead();
+  }, true);
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variations Typ IA, IB und II: was sich in Modul 3 ändert | DossierPilot</title>
+<meta name="description" content="Typ IA, IB oder II: was die Einstufung für Modul 3 bedeutet, welche Abschnitte eine Änderung betrifft und wie Sie Folgeänderungen nicht übersehen.">
+<link rel="canonical" href="https://dossierpilot.ai/ratgeber/variations-modul-3/">
+<link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/variations-modul-3/">
+<link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/variations-module-3/">
+<link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/variations-module-3/">
+<link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/variations-module-3/">
+<meta property="og:title" content="Variations Typ IA, IB und II: was sich in Modul 3 ändert | DossierPilot">
+<meta property="og:description" content="Typ IA, IB oder II: was die Einstufung für Modul 3 bedeutet, welche Abschnitte eine Änderung betrifft und wie Sie Folgeänderungen nicht übersehen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dossierpilot.ai/ratgeber/variations-modul-3/">
+<meta property="og:site_name" content="DossierPilot">
+<meta property="og:image" content="https://dossierpilot.ai/og-dossierpilot-de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Variations Typ IA, IB und II: was sich in Modul 3 ändert – und wie Sie den Überblick behalten",
+  "description": "Typ IA, IB oder II: was die Einstufung für Modul 3 bedeutet, welche Abschnitte eine Änderung betrifft und wie Sie Folgeänderungen nicht übersehen.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "mainEntityOfPage": "https://dossierpilot.ai/ratgeber/variations-modul-3/",
+  "image": "https://dossierpilot.ai/og-dossierpilot-de.jpg",
+  "author": {
+   "@type": "Person",
+   "name": "Nicole Schmierl",
+   "jobTitle": "Sales & Business Development",
+   "image": "https://dossierpilot.ai/ratgeber/nicole-schmierl.jpg",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Landau4Consulting GmbH",
+    "url": "https://l4c.ai"
+   }
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "DossierPilot",
+   "url": "https://dossierpilot.ai/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "DossierPilot",
+    "item": "https://dossierpilot.ai/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Ratgeber",
+    "item": "https://dossierpilot.ai/ratgeber/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Variations Typ IA, IB und II",
+    "item": "https://dossierpilot.ai/ratgeber/variations-modul-3/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Wer entscheidet, ob eine Änderung Typ IA, IB oder II ist?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Der Zulassungsinhaber stuft die Änderung anhand der Variations-Guidelines ein. Ist eine Änderung dort nicht aufgeführt, kann er bei der zuständigen Behörde eine Einstufungsempfehlung nach Artikel 5 der Variations-Verordnung einholen."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Was hat sich mit dem neuen EU-Rahmen geändert?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Die überarbeitete Variations-Verordnung gilt seit dem 1. Januar 2025, die neuen Variations-Guidelines seit dem 15. Januar 2026. Sie bringen überarbeitete Einstufungskategorien und ein aktualisiertes elektronisches Antragsformular (eAF). Die CTD-Struktur von Modul 3 bleibt gleich."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Kann KI die Einstufung übernehmen?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "DossierPilot unterstützt bei der Dokumentation: Es aktualisiert die betroffenen Abschnitte und macht Widersprüche sichtbar. Die regulatorische Einstufung und die Freigabe bleiben bewusst beim RA-Team."
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/space-grotesk-latin-700-normal.woff2) format('woff2')}
+
+*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D1B2A;background:#FFFFFF}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif}
+summary{cursor:pointer}
+@media (max-width: 760px){
+h1{font-size:34px!important;line-height:1.15!important}
+h2{font-size:30px!important}
+header nav{display:none!important}
+section > div, section{padding-left:20px!important;padding-right:20px!important}
+}
+html{scroll-behavior:smooth}
+</style>
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.st-r{display:grid;grid-template-columns:110px 1.3fr 1.7fr;gap:16px;padding:14px 0;border-top:1px solid #E8EDF2;font-size:15.5px;line-height:1.5;color:#2A3A4A}
+.st-r.h{border-top:0;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#5A6B7B}
+.st-c{font-weight:700;color:#0B6E6E}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+.card{background:#FFFFFF;border:1px solid #DCE3EA;border-radius:14px;padding:22px}
+.card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;font-size:15px;line-height:1.55;color:#3B4B5B}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700}
+.dk{background:#182A3E;border-radius:14px;padding:20px}.dk p{margin:6px 0 0;font-size:15px;color:#C9D3DD}.dk .t{margin:0;font-weight:700;font-size:17px;color:#FFFFFF}
+.get{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:16.5px;color:#2A3A4A}.get li{display:flex;gap:12px}.get span{color:#0B6E6E;font-weight:700}
+details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+details{margin-top:12px}summary{font-weight:600;font-size:17px}details p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#3B4B5B}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.lang a{padding:4px 10px;border-radius:6px;color:#3B4B5B;text-decoration:none;font-weight:500;font-size:14px}.lang a[aria-current]{background:#0D1B2A;color:#FFFFFF;font-weight:600}
+@media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.st-r{grid-template-columns:1fr;gap:2px}.st-r.h{display:none}h1{font-size:34px!important}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
+</style>
+<style>.dd{position:relative;display:inline-block}.dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}.dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.14);padding:8px;min-width:280px}.dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}.dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}.mnav{display:none}@media (max-width:760px){.mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 20px 14px}.mnav a{padding:7px 12px;border-radius:999px;background:#F0FAF9;color:#0B6E6E;text-decoration:none;font-size:14px;font-weight:600}}</style>
+<style>
+.rw{max-width:760px;margin:0 auto;padding:0 24px}
+.art h2{margin:44px 0 0;font-size:27px;line-height:1.25}
+.art h3{margin:26px 0 0;font-size:19px}
+.art p,.art li{font-size:17.5px;line-height:1.75;color:#2A3A4A}
+.art p{margin:14px 0 0}
+.art ul{margin:12px 0 0;padding-left:22px}.art li{margin:6px 0}
+.art a{color:#0B6E6E}
+.rbox{margin:22px 0 0;padding:18px 20px;border-radius:12px;background:#F7F9FB;border:1px solid #E3E8EE}
+.rbox p{margin:6px 0 0;font-size:16px}.rbox b{color:#0B6E6E}
+.rnum{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700;margin-right:10px;font-size:16px;vertical-align:2px}
+.rchk{list-style:none;padding:0!important}.rchk li{display:flex;gap:10px}.rchk li:before{content:"☐";color:#0B6E6E;font-weight:700}
+.rcta{margin:48px 0 0;padding:28px;border-radius:16px;background:#0D1B2A;color:#FFFFFF}
+.rcta p{color:#C9D3DD!important;margin:10px 0 0}
+.rbtn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none!important;font-weight:700;font-size:15.5px}
+.rtoc{margin:28px 0 0;padding:18px 22px;border-radius:12px;border:1px solid #E3E8EE}
+.rtoc a{text-decoration:none}.rtoc li{font-size:16px!important;margin:4px 0}
+.rcard{display:block;padding:24px;border-radius:14px;border:1px solid #DCE3EA;background:#FFFFFF;text-decoration:none;color:#0D1B2A}
+.rcard:hover{border-color:#2EC4B6}
+.rtabw{margin:18px 0 0;overflow-x:auto}.rtab{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.55}
+.rtab th{text-align:left;background:#F7F9FB;color:#0D1B2A;padding:10px 12px;border-bottom:2px solid #DCE3EA;font-size:14px}
+.rtab td{padding:11px 12px;border-bottom:1px solid #E3E8EE;vertical-align:top;color:#2A3A4A}
+@media (max-width:600px){.rtab{font-size:14.5px}.rtab td,.rtab th{padding:9px 8px}}
+@media (max-width:600px){.art h2{font-size:23px}h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E8EDF2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; color: #0D1B2A"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Dossier<span style="color: #0B6E6E">Pilot</span></span><span style="font-size: 12px; color: #5A6B7B; margin-top: 3px">KI-Agent für CMC-Dossiers (Modul 3)</span></a>
+<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<span class="dd"><a href="/#agenten" aria-haspopup="true" style="color: #3B4B5B; text-decoration: none">Funktionen ▾</a><span class="dd-m"><span class="dd-in"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a></span></span></span>
+<a href="/#ablauf" style="color: #3B4B5B; text-decoration: none">So funktioniert’s</a>
+<a href="/#sicherheit" style="color: #3B4B5B; text-decoration: none">Sicherheit</a>
+<a href="/#faq" style="color: #3B4B5B; text-decoration: none">FAQ</a>
+<a href="/ratgeber/" style="color: #0B6E6E; text-decoration: none; font-weight: 700">Ratgeber</a>
+<a href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="padding: 9px 16px; border-radius: 8px; background: #2EC4B6; color: #0D1B2A; text-decoration: none; font-weight: 700">Demo vereinbaren</a>
+</nav>
+<span class="lang" style="display: flex; gap: 4px; padding: 4px; border: 1px solid #D6DEE6; border-radius: 8px"><a href="/ratgeber/variations-modul-3/" aria-current="page">DE</a><a href="/en/guide/variations-module-3/">EN</a><a href="/fr/guide/variations-module-3/">FR</a></span>
+</div>
+<div class="mnav" role="navigation" aria-label="Funktionen"><a href="/stabilitaetsdaten/">Stabilitätsdaten aktualisieren</a><a href="/dossier-erstellung/">Dossier-Erstellung</a><a href="/ratgeber/">Ratgeber</a></div>
+</header>
+<main>
+<article class="rw art" style="padding-top:28px;padding-bottom:72px">
+<nav aria-label="Breadcrumb" style="font-size:14px;color:#5A6B7B"><a href="/">DossierPilot</a> › <a href="/ratgeber/">Ratgeber</a> › Variations</nav>
+<p style="margin:26px 0 0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">Ratgeber · Lifecycle-Pflege</p>
+<h1 style="margin:10px 0 0;font-size:40px;line-height:1.15;letter-spacing:-0.5px">Variations Typ IA, IB und II: was sich in Modul 3 ändert – und wie Sie den Überblick behalten</h1>
+<p style="margin:16px 0 0;font-size:15px;color:#5A6B7B">20. Dezember 2026 · Lesezeit ca. 6 Minuten · Nicole Schmierl, Sales &amp; Business Development</p>
+<p style="font-size:19px!important">Nach der Zulassung steht Modul 3 nicht still. Ein neuer Wirkstoffhersteller, eine engere Spezifikation, eine längere Laufzeit: Jede dieser Änderungen ist eine Variation – und jede muss am Ende im Dossier sichtbar sein. Die Einstufung als Typ IA, IB oder II entscheidet über das Verfahren. Die meiste Arbeit steckt aber woanders: in den Abschnitten von Modul 3, die von der Änderung mitbetroffen sind.</p>
+<p>Dieser Artikel gibt einen kompakten Überblick über die drei Typen, zeigt, welche Abschnitte typische CMC-Änderungen berühren, und nennt die häufigsten Stolperstellen.</p>
+<nav class="rtoc" aria-label="Inhalt"><ul style="margin:0;padding-left:18px"><li><a href="#rahmen">Der aktuelle Rahmen in der EU</a></li><li><a href="#typen">Typ IA, IB und II im Überblick</a></li><li><a href="#abschnitte">Welche Abschnitte eine Änderung betrifft</a></li><li><a href="#stolperstellen">Vier typische Stolperstellen</a></li><li><a href="#checkliste">Checkliste für jede Variation</a></li></ul></nav>
+<h2 id="rahmen">Der aktuelle Rahmen in der EU</h2>
+<p>Grundlage ist die Variations-Verordnung (EG) Nr. 1234/2008. Ihre überarbeitete Fassung durch die Verordnung (EU) 2024/1701 gilt seit dem 1. Januar 2025. Seit dem 15. Januar 2026 gelten außerdem neue Variations-Guidelines der EU-Kommission mit überarbeiteten Einstufungskategorien und einem aktualisierten elektronischen Antragsformular (eAF).</p>
+<div class="rbox"><b>Wichtig für die Praxis</b><p>Mit der ersten Typ-IA-Änderung, die ab dem 15. Januar 2026 umgesetzt wurde, beginnt ein neuer Zyklus für das Annual Update – sofern keine der vorgesehenen Ausnahmen greift. Einstufungen aus älteren Vorlagen oder SOPs sollten Sie gegen die neuen Kategorien prüfen. Quelle: <a href="https://www.ema.europa.eu/en/guidance-application-revised-variations-framework" target="_blank" rel="noopener">EMA, Guidance on the application of the revised variations framework</a></p></div>
+<h2 id="typen">Typ IA, IB und II im Überblick</h2>
+<div class="rtabw"><table class="rtab"><thead><tr><th>Typ</th><th>Prinzip</th><th>Was das für Modul 3 bedeutet</th></tr></thead><tbody><tr><td><b>IA</b></td><td>Geringfügige Änderung: erst umsetzen, dann melden („do and tell“) – je nach Kategorie sofort oder gesammelt im Annual Update.</td><td>Die Abschnitte müssen den umgesetzten Stand zeigen, wenn gemeldet wird. Oft sind es wenige Stellen – die aber leicht vergessen werden.</td></tr><tr><td><b>IB</b></td><td>Geringfügige Änderung, die vor der Umsetzung gemeldet wird („tell, wait and do“). Umgesetzt wird erst, wenn die Behörde innerhalb der Frist keine Einwände erhebt.</td><td>Die geänderten Abschnitte werden mit der Meldung eingereicht und müssen vollständig und in sich stimmig sein.</td></tr><tr><td><b>II</b></td><td>Größere Änderung mit möglichem Einfluss auf Qualität, Sicherheit oder Wirksamkeit. Umsetzung erst nach Genehmigung.</td><td>Meist mehrere Abschnitte mit neuen Daten, etwa Validierung, Stabilität oder Chargenanalysen. Rückfragen der Behörde führen oft zu weiteren Überarbeitungen.</td></tr></tbody></table></div>
+<p style="font-size:15.5px!important;color:#5A6B7B">Welche Kategorie im Einzelfall gilt und welche Bedingungen und Unterlagen dafür nötig sind, legen die Variations-Guidelines fest. Die Einstufung trifft der Zulassungsinhaber.</p>
+<h2 id="abschnitte">Welche Abschnitte eine Änderung betrifft</h2>
+<p>Die Einstufung sagt, wie eingereicht wird. Welche Abschnitte angepasst werden müssen, steht dort nicht auf einen Blick. Diese Übersicht zeigt typische Zusammenhänge – sie ersetzt nicht die Prüfung im Einzelfall:</p>
+<div class="rtabw"><table class="rtab"><thead><tr><th>Änderung</th><th>Typischerweise betroffen</th></tr></thead><tbody><tr><td>Neue oder geänderte Spezifikation (Fertigarzneimittel)</td><td>3.2.P.5.1, 3.2.P.5.6 (Begründung), Akzeptanzkriterien in den Stabilitätstabellen 3.2.P.8.3</td></tr><tr><td>Neue oder geänderte Analysenmethode</td><td>3.2.P.5.2, 3.2.P.5.3 (Validierung), ggf. 3.2.P.5.1 und 3.2.P.8</td></tr><tr><td>Neuer Herstellungsstandort</td><td>3.2.P.3.1, ggf. 3.2.P.3.3 bis 3.2.P.3.5, Chargenanalysen 3.2.P.5.4, Stabilitätsdaten 3.2.P.8</td></tr><tr><td>Neuer Wirkstoffhersteller</td><td>3.2.S.2.1 bzw. Bezug auf ASMF oder CEP, 3.2.S.4, ggf. 3.2.S.7 und 3.2.P.5</td></tr><tr><td>Änderung der Laufzeit oder Lagerbedingungen</td><td>3.2.P.8.1, 3.2.P.8.3, ggf. 3.2.P.8.2 – sowie die Produktinformation in Modul 1</td></tr><tr><td>Änderung der Primärverpackung</td><td>3.2.P.7, ggf. 3.2.P.2 und 3.2.P.8</td></tr></tbody></table></div>
+<p>Wie Sie Stabilitätstabellen bei solchen Änderungen sauber nachziehen, lesen Sie in unserem Artikel <a href="/ratgeber/stabilitaetsdaten-fehler/">Stabilitätsdaten in 3.2.P.8 aktualisieren: die 5 häufigsten Fehler</a>.</p>
+<h2 id="stolperstellen">Vier typische Stolperstellen</h2>
+<h3>1. Folgeänderungen übersehen</h3><p>Die Spezifikation in 3.2.P.5.1 ist angepasst, die Stabilitätstabellen in 3.2.P.8.3 zeigen aber noch die alten Akzeptanzkriterien. Solche Widersprüche fallen meist erst bei der nächsten Änderung auf – oder in einer Rückfrage der Behörde.</p><h3>2. Parallele Verfahren am selben Abschnitt</h3><p>Laufen zwei Variations gleichzeitig, die denselben Abschnitt betreffen, entstehen leicht Versionen, die sich gegenseitig überschreiben. Jede Einreichung muss auf dem jeweils gültigen Stand aufbauen.</p><h3>3. Typ-IA-Änderungen ohne aktuelles Dossier</h3><p>Weil Typ-IA-Änderungen erst nach der Umsetzung gemeldet werden, hinkt die Dokumentation oft hinterher. Bis zum Annual Update sammeln sich dann mehrere kleine Änderungen, die alle auf einmal nachgezogen werden müssen.</p><h3>4. Umgesetzter Stand und Dossier laufen auseinander</h3><p>Was im Qualitätssystem freigegeben ist, muss sich im Dossier wiederfinden. Abweichungen zwischen Herstellung, Prüfung und eingereichtem Text werden spätestens bei Inspektionen oder Rückfragen zum Problem.</p>
+<h2 id="checkliste">Checkliste für jede Variation</h2>
+<ul class="rchk"><li>Einstufung gegen die aktuell gültigen Variations-Guidelines geprüft</li><li>Alle betroffenen Abschnitte in Modul 3 identifiziert, nicht nur der Hauptabschnitt</li><li>Spezifikationen, Methoden und Stabilitätstabellen untereinander stimmig</li><li>Auf dem zuletzt genehmigten bzw. eingereichten Stand aufgebaut</li><li>Parallel laufende Verfahren zum selben Abschnitt berücksichtigt</li><li>Typ-IA-Änderungen zeitnah im Dossier nachgezogen, nicht erst zum Annual Update</li><li>Folgen für die Produktinformation in Modul 1 geprüft</li><li>Jede Änderung mit Quelle und Begründung dokumentiert</li></ul>
+<h2>Wie DossierPilot dabei hilft</h2>
+<p>DossierPilot aktualisiert die betroffenen Abschnitte direkt in Ihren Word-Dokumenten – mit Änderungsverfolgung und Quelle für jeden Wert. Dabei prüft der Agent die bestehenden Daten mit und hält alle Änderungen und Befunde im Änderungsprotokoll fest, zum Beispiel Akzeptanzkriterien, die nicht mehr zur Spezifikation passen. Einstufung und Freigabe bleiben bei Ihrem RA-Team, das eCTD-Lifecycle-Management bleibt in Ihrem bestehenden Werkzeug.</p>
+<div class="rcta">
+<h2 style="margin:0;font-size:24px;color:#FFFFFF">Ihre nächste Variation als Pilotprojekt</h2>
+<p>Wir aktualisieren einen betroffenen Abschnitt mit Ihren echten Unterlagen – inklusive Änderungsprotokoll mit allen Befunden.</p>
+<div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="rbtn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="background:#2EC4B6;color:#0D1B2A">Demo vereinbaren</a><a class="rbtn" href="/stabilitaetsdaten/" style="background:transparent;border:1px solid #5A6B7B;color:#FFFFFF">Beispiel: Stabilitäts-Update</a></div>
+</div>
+<h2>Häufige Fragen</h2>
+<h3>Wer entscheidet, ob eine Änderung Typ IA, IB oder II ist?</h3><p>Der Zulassungsinhaber stuft die Änderung anhand der Variations-Guidelines ein. Ist eine Änderung dort nicht aufgeführt, kann er bei der zuständigen Behörde eine Einstufungsempfehlung nach Artikel 5 der Variations-Verordnung einholen.</p><h3>Was hat sich mit dem neuen EU-Rahmen geändert?</h3><p>Die überarbeitete Variations-Verordnung gilt seit dem 1. Januar 2025, die neuen Variations-Guidelines seit dem 15. Januar 2026. Sie bringen überarbeitete Einstufungskategorien und ein aktualisiertes elektronisches Antragsformular (eAF). Die CTD-Struktur von Modul 3 bleibt gleich.</p><h3>Kann KI die Einstufung übernehmen?</h3><p>DossierPilot unterstützt bei der Dokumentation: Es aktualisiert die betroffenen Abschnitte und macht Widersprüche sichtbar. Die regulatorische Einstufung und die Freigabe bleiben bewusst beim RA-Team.</p>
+<div class="rbox" style="margin-top:40px"><b>Weiterlesen</b><p><a href="/ratgeber/stabilitaetsdaten-fehler/">Stabilitätsdaten in 3.2.P.8 aktualisieren: die 5 häufigsten Fehler →</a></p></div>
+<aside aria-label="Über die Autorin" style="margin:48px 0 0;padding:22px;border-radius:14px;border:1px solid #E3E8EE;display:flex;gap:18px;align-items:center">
+<img src="/ratgeber/nicole-schmierl.jpg" alt="Nicole Schmierl" width="88" height="88" style="width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 88px">
+<div><p style="margin:0;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">Über die Autorin</p>
+<p style="margin:4px 0 0;font-size:18px!important;font-weight:700;color:#0D1B2A">Nicole Schmierl</p>
+<p style="margin:2px 0 0;font-size:15.5px!important;color:#4A5A6A">Sales &amp; Business Development bei der <a href="https://l4c.ai">Landau4Consulting GmbH</a>, dem Unternehmen hinter DossierPilot.</p></div>
+</aside>
+</article>
+</main>
+<footer style="background: #0D1B2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
+<span>DossierPilot – ein Produkt der Landau4Consulting GmbH · Grünwald · Microsoft-Partner</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/" style="color: #A9B6C3">Startseite</a><a href="/ratgeber/" style="color: #A9B6C3">Ratgeber</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Impressum</a><a href="/datenschutz.html" style="color: #A9B6C3">Datenschutz</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Cookie-Einstellungen</a></span>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 22px;font-size:14px;color:#A9B6C3">Kontakt: <a href="tel:+4989693141100" style="color:#FFFFFF;text-decoration:none">+49 89 693 141 100</a> · <a href="mailto:info@landau4consulting.de" style="color:#FFFFFF;text-decoration:none">info@landau4consulting.de</a></div>
+</footer>
+<!-- Cookie-/Tracking-Einwilligung -->
+<div id="dp-consent" role="dialog" aria-live="polite" aria-label="Cookie-Einstellungen" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">
+<p style="margin:0 0 14px;color:#FFFFFF;">Wir möchten messen, ob Besucher über unsere Anzeigen in ChatGPT zu uns finden. Dafür nutzen wir mit Ihrer Einwilligung das Mess-Pixel von OpenAI. Mehr in der <a href="/datenschutz.html" style="color:#2EC4B6;">Datenschutzerklärung</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+<button type="button" onclick="dpConsentChoice('granted')" style="background:#2EC4B6;color:#0D1B2A;border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700;">Akzeptieren</button>
+<button type="button" onclick="dpConsentChoice('denied')" style="background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:10px 18px;cursor:pointer;font:inherit;font-weight:600;">Ablehnen</button>
+</div>
+</div>
+<script>
+function dpShowConsent() { var el = document.getElementById('dp-consent'); if (el) el.style.display = 'block'; }
+function dpConsentChoice(v) {
+  if (window.dpConsent) window.dpConsent.set(v);
+  var el = document.getElementById('dp-consent'); if (el) el.style.display = 'none';
+  if (v === 'denied') { try { if (window.oaiq) location.reload(); } catch (e) {} }
+}
+(function () { if (!window.dpConsent || !window.dpConsent.get()) dpShowConsent(); })();
+</script>
+</body>
+</html>

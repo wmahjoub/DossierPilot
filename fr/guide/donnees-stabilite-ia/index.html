@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- ChatGPT Ads Pixel (OpenAI) – lädt nur nach Einwilligung -->
+<script>
+(function (w, d) {
+  var KEY = 'dp_consent_ads';
+  function getConsent() { try { return w.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadPixel() {
+    if (w.oaiq) return;
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(w, d, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+    w.oaiq('init', { pixelId: 'B79khsevnYnTwcWmMLzxji' });
+  }
+  w.dpConsent = {
+    get: getConsent,
+    set: function (v) {
+      try { w.localStorage.setItem(KEY, v); } catch (e) {}
+      if (v === 'granted') loadPixel();
+    }
+  };
+  /* Conversion: Klick auf "Demo vereinbaren" / "Pilotprojekt besprechen" (Microsoft Bookings) */
+  w.dpTrackLead = function () {
+    if (getConsent() === 'granted' && w.oaiq) {
+      w.oaiq('measure', 'appointment_scheduled', { type: 'customer_action' });
+    }
+  };
+  if (getConsent() === 'granted') loadPixel();
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="bookings.cloud.microsoft"]');
+    if (a) w.dpTrackLead();
+  }, true);
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mettre à jour les données de stabilité en 3.2.P.8.3 avec l’IA | DossierPilot</title>
+<meta name="description" content="Ce que l’IA prend en charge de façon fiable lors d’une mise à jour de stabilité du Module 3, ses limites et les décisions qui restent à l’équipe RA – avec check-list.">
+<link rel="canonical" href="https://dossierpilot.ai/fr/guide/donnees-stabilite-ia/">
+<link rel="alternate" hreflang="de" href="https://dossierpilot.ai/ratgeber/stabilitaetsdaten-ki/">
+<link rel="alternate" hreflang="en" href="https://dossierpilot.ai/en/guide/stability-data-ai/">
+<link rel="alternate" hreflang="fr" href="https://dossierpilot.ai/fr/guide/donnees-stabilite-ia/">
+<link rel="alternate" hreflang="x-default" href="https://dossierpilot.ai/en/guide/stability-data-ai/">
+<meta property="og:title" content="Mettre à jour les données de stabilité en 3.2.P.8.3 avec l’IA | DossierPilot">
+<meta property="og:description" content="Ce que l’IA prend en charge de façon fiable lors d’une mise à jour de stabilité du Module 3, ses limites et les décisions qui restent à l’équipe RA – avec check-list.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dossierpilot.ai/fr/guide/donnees-stabilite-ia/">
+<meta property="og:site_name" content="DossierPilot">
+<meta property="og:image" content="https://dossierpilot.ai/og-dossierpilot-fr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mettre à jour les données de stabilité en 3.2.P.8.3 avec l’IA : ce qui fonctionne et ce que l’humain doit vérifier",
+  "description": "Ce que l’IA prend en charge de façon fiable lors d’une mise à jour de stabilité du Module 3, ses limites et les décisions qui restent à l’équipe RA – avec check-list.",
+  "inLanguage": "fr",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "mainEntityOfPage": "https://dossierpilot.ai/fr/guide/donnees-stabilite-ia/",
+  "image": "https://dossierpilot.ai/og-dossierpilot-fr.jpg",
+  "author": {
+   "@type": "Person",
+   "name": "Nicole Schmierl",
+   "jobTitle": "Sales & Business Development",
+   "image": "https://dossierpilot.ai/ratgeber/nicole-schmierl.jpg",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Landau4Consulting GmbH",
+    "url": "https://l4c.ai"
+   }
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "DossierPilot",
+   "url": "https://dossierpilot.ai/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "DossierPilot",
+    "item": "https://dossierpilot.ai/fr.html"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Guide",
+    "item": "https://dossierpilot.ai/fr/guide/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Mettre à jour les données de stabilité avec l’IA",
+    "item": "https://dossierpilot.ai/fr/guide/donnees-stabilite-ia/"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Peut-on utiliser l’IA pour les textes d’un dossier d’AMM ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Aucune règle n’interdit d’utiliser des outils pour préparer les textes du dossier. L’essentiel est que le titulaire de l’AMM reste responsable du contenu, que le résultat soit vérifié par des experts et que l’origine de chaque valeur soit traçable. Dans son document de réflexion sur l’IA dans le cycle de vie des médicaments, l’EMA insiste sur un usage fondé sur les risques et sous responsabilité humaine."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "L’IA remplace-t-elle la vérification par l’équipe RA ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Non. Elle remplace la ressaisie et le recoupement ligne par ligne. La vérification devient plus ciblée : votre équipe voit quelles valeurs ont été modifiées, d’où elles proviennent et où l’agent a détecté des anomalies."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Que change la nouvelle ICH Q1 pour la mise à jour de la section 3.2.P.8.3 ?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "La ligne directrice adoptée en novembre 2026 reformule les exigences relatives aux études de stabilité. La structure de la section 3.2.P.8 du CTD reste la même. La date d’application dans l’UE n’est pas encore fixée – revoyez vos protocoles de stabilité dès que les dates de mise en œuvre seront connues."
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/space-grotesk-latin-700-normal.woff2) format('woff2')}
+
+*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0D1B2A;background:#FFFFFF}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif}
+summary{cursor:pointer}
+@media (max-width: 760px){
+h1{font-size:34px!important;line-height:1.15!important}
+h2{font-size:30px!important}
+header nav{display:none!important}
+section > div, section{padding-left:20px!important;padding-right:20px!important}
+}
+html{scroll-behavior:smooth}
+</style>
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.st-r{display:grid;grid-template-columns:110px 1.3fr 1.7fr;gap:16px;padding:14px 0;border-top:1px solid #E8EDF2;font-size:15.5px;line-height:1.5;color:#2A3A4A}
+.st-r.h{border-top:0;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#5A6B7B}
+.st-c{font-weight:700;color:#0B6E6E}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:28px}
+.card{background:#FFFFFF;border:1px solid #DCE3EA;border-radius:14px;padding:22px}
+.card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;font-size:15px;line-height:1.55;color:#3B4B5B}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700}
+.dk{background:#182A3E;border-radius:14px;padding:20px}.dk p{margin:6px 0 0;font-size:15px;color:#C9D3DD}.dk .t{margin:0;font-weight:700;font-size:17px;color:#FFFFFF}
+.get{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:16.5px;color:#2A3A4A}.get li{display:flex;gap:12px}.get span{color:#0B6E6E;font-weight:700}
+details{border:1px solid #DCE3EA;border-radius:12px;padding:18px 22px}details+details{margin-top:12px}summary{font-weight:600;font-size:17px}details p{margin:12px 0 0;font-size:16px;line-height:1.6;color:#3B4B5B}
+.btn{display:inline-block;padding:15px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.lang a{padding:4px 10px;border-radius:6px;color:#3B4B5B;text-decoration:none;font-weight:500;font-size:14px}.lang a[aria-current]{background:#0D1B2A;color:#FFFFFF;font-weight:600}
+@media (max-width:860px){.g4{grid-template-columns:1fr 1fr}.st-r{grid-template-columns:1fr;gap:2px}.st-r.h{display:none}h1{font-size:34px!important}}
+@media (max-width:560px){.g4{grid-template-columns:1fr}.wrap{padding:0 20px}}
+</style>
+<style>.dd{position:relative;display:inline-block}.dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}.dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.14);padding:8px;min-width:280px}.dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}.dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}.dd:hover .dd-m,.dd:focus-within .dd-m{display:block}.mnav{display:none}@media (max-width:760px){.mnav{display:flex;flex-wrap:wrap;gap:8px;max-width:1200px;margin:0 auto;padding:0 20px 14px}.mnav a{padding:7px 12px;border-radius:999px;background:#F0FAF9;color:#0B6E6E;text-decoration:none;font-size:14px;font-weight:600}}</style>
+<style>
+.rw{max-width:760px;margin:0 auto;padding:0 24px}
+.art h2{margin:44px 0 0;font-size:27px;line-height:1.25}
+.art h3{margin:26px 0 0;font-size:19px}
+.art p,.art li{font-size:17.5px;line-height:1.75;color:#2A3A4A}
+.art p{margin:14px 0 0}
+.art ul{margin:12px 0 0;padding-left:22px}.art li{margin:6px 0}
+.art a{color:#0B6E6E}
+.rbox{margin:22px 0 0;padding:18px 20px;border-radius:12px;background:#F7F9FB;border:1px solid #E3E8EE}
+.rbox p{margin:6px 0 0;font-size:16px}.rbox b{color:#0B6E6E}
+.rnum{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:#E6F7F5;color:#0B6E6E;font-weight:700;margin-right:10px;font-size:16px;vertical-align:2px}
+.rchk{list-style:none;padding:0!important}.rchk li{display:flex;gap:10px}.rchk li:before{content:"☐";color:#0B6E6E;font-weight:700}
+.rcta{margin:48px 0 0;padding:28px;border-radius:16px;background:#0D1B2A;color:#FFFFFF}
+.rcta p{color:#C9D3DD!important;margin:10px 0 0}
+.rbtn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none!important;font-weight:700;font-size:15.5px}
+.rtoc{margin:28px 0 0;padding:18px 22px;border-radius:12px;border:1px solid #E3E8EE}
+.rtoc a{text-decoration:none}.rtoc li{font-size:16px!important;margin:4px 0}
+.rcard{display:block;padding:24px;border-radius:14px;border:1px solid #DCE3EA;background:#FFFFFF;text-decoration:none;color:#0D1B2A}
+.rcard:hover{border-color:#2EC4B6}
+.rtabw{margin:18px 0 0;overflow-x:auto}.rtab{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.55}
+.rtab th{text-align:left;background:#F7F9FB;color:#0D1B2A;padding:10px 12px;border-bottom:2px solid #DCE3EA;font-size:14px}
+.rtab td{padding:11px 12px;border-bottom:1px solid #E3E8EE;vertical-align:top;color:#2A3A4A}
+@media (max-width:600px){.rtab{font-size:14.5px}.rtab td,.rtab th{padding:9px 8px}}
+@media (max-width:600px){.art h2{font-size:23px}h1{font-size:32px!important}}
+</style>
+</head>
+<body>
+<header class="hdk" style="position: sticky; top: 0; z-index: 40">
+<style>
+header.hdk{background:#0D1B2A;border-bottom:1px solid rgba(255,255,255,.08)}
+header.hdk .hd{max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+header.hdk .hd nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+header.hdk .hd nav>a,header.hdk .hd nav .dd>a{color:#C9D3DD;text-decoration:none;white-space:nowrap}
+@media (max-width:1240px){header.hdk .hd nav{gap:18px;font-size:14.5px}header.hdk .hd{gap:18px}}
+header.hdk .hd nav>a:hover,header.hdk .hd nav .dd>a:hover{color:#FFFFFF}
+header.hdk .rt{display:flex;align-items:center;gap:14px}
+header.hdk .lg a{padding:3px 8px;border-radius:6px;color:#8FA0B0;text-decoration:none;font-size:13px;font-weight:600}
+header.hdk .lg a[aria-current]{background:rgba(255,255,255,.1);color:#FFFFFF}
+header.hdk .cta{padding:10px 18px;border-radius:9px;background:#2EC4B6;color:#0D1B2A;text-decoration:none;font-weight:700;font-size:14.5px;white-space:nowrap}
+header.hdk .dd{position:relative;display:inline-block}
+header.hdk .dd-m{display:none;position:absolute;top:100%;left:-14px;padding-top:12px;z-index:50}
+header.hdk .dd-in{display:block;background:#FFFFFF;border:1px solid #DCE3EA;border-radius:12px;box-shadow:0 12px 32px rgba(13,27,42,.18);padding:8px;min-width:240px}
+header.hdk .dd-in a{display:block;padding:10px 14px;border-radius:8px;color:#0D1B2A!important;text-decoration:none;font-weight:600;white-space:nowrap}
+header.hdk .dd-in a:hover{background:#F0FAF9;color:#0B6E6E!important}
+header.hdk .dd:hover .dd-m,header.hdk .dd:focus-within .dd-m{display:block}
+header.hdk .mnav{display:none}
+@media (max-width:1080px){header.hdk .hd nav{display:none}header.hdk .hd{padding:12px 16px;gap:10px}header.hdk .rt{gap:8px}header.hdk .cta{padding:8px 12px;font-size:13.5px}header.hdk .lg a{padding:3px 5px}
+header.hdk .mnav{display:flex;flex-wrap:wrap;gap:7px;max-width:1200px;margin:0 auto;padding:0 16px 14px}
+header.hdk .mnav a{padding:6px 11px;border-radius:999px;background:rgba(46,196,182,.12);color:#7FE3D9;text-decoration:none;font-size:14px;font-weight:600}}
+@media (max-width:520px){header.hdk .cta .l{display:none}header.hdk .cta .s{display:inline!important}}
+</style>
+<div class="hd">
+<a href="/fr.html" style="text-decoration:none;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:25px;letter-spacing:-0.5px">Dossier<span style="color:#2EC4B6">Pilot</span></a>
+<nav aria-label="Navigation">
+<span class="dd"><a href="/fr.html#agenten" aria-haspopup="true">Fonctions ▾</a><span class="dd-m"><span class="dd-in"><a href="/fr/donnees-stabilite/">Mise à jour des données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a></span></span></span>
+<a href="/fr.html#ablauf">Fonctionnement</a>
+<a href="/fr.html#sicherheit">Sécurité</a>
+<a href="/fr/guide/">Guide</a>
+<a href="/fr/a-propos/">À propos</a>
+</nav>
+<div class="rt">
+<span class="lg"><a href="/ratgeber/stabilitaetsdaten-ki/">DE</a><a href="/en/guide/stability-data-ai/">EN</a><a href="/fr/guide/donnees-stabilite-ia/" aria-current="page">FR</a></span>
+<a class="cta" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener"><span class="l">Demander une démo</span><span class="s" style="display:none">Démo</span></a>
+</div>
+</div>
+<div class="mnav" role="navigation" aria-label="Menu"><a href="/fr/donnees-stabilite/">Données de stabilité</a><a href="/fr/redaction-cmc/">Rédaction CMC</a><a href="/fr.html#sicherheit">Sécurité</a><a href="/fr/guide/">Guide</a><a href="/fr/a-propos/">À propos</a></div>
+</header>
+<main>
+<article class="rw art" style="padding-top:28px;padding-bottom:72px">
+<nav aria-label="Breadcrumb" style="font-size:14px;color:#5A6B7B"><a href="/fr.html">DossierPilot</a> › <a href="/fr/guide/">Guide</a> › Stabilité avec l’IA</nav>
+<p style="margin:26px 0 0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">Guide · IA en affaires réglementaires</p>
+<h1 style="margin:10px 0 0;font-size:40px;line-height:1.15;letter-spacing:-0.5px">Mettre à jour les données de stabilité en 3.2.P.8.3 avec l’IA : ce qui fonctionne et ce que l’humain doit vérifier</h1>
+<p style="margin:16px 0 0;font-size:15px;color:#5A6B7B">26 décembre 2026 · Lecture : env. 8 minutes · Nicole Schmierl, Sales &amp; Business Development</p>
+<p style="font-size:19px!important">De nouveaux rapports d’analyse arrivent, les résultats doivent être reportés dans les tableaux de la section 3.2.P.8.3 – et au final, tout doit être juste. L’IA peut aujourd’hui faire précisément ce travail en quelques minutes. La question n’est plus de savoir si l’IA peut reporter des données de stabilité, mais comment répartir intelligemment le travail entre l’agent et l’équipe RA.</p>
+<p>Cet article montre ce qui fonctionne de manière fiable, où l’IA atteint ses limites et quelles décisions restent volontairement à l’humain. Les exemples sont tirés de mises à jour de stabilité réalisées pour des médicaments autorisés.</p>
+<nav class="rtoc" aria-label="Sommaire"><ul style="margin:0;padding-left:18px"><li><a href="#kann">Ce que l’IA fait bien lors d’une mise à jour de stabilité</a></li><li><a href="#mensch">Qui fait quoi : l’IA et l’humain en un coup d’œil</a></li><li><a href="#grenzen">Cinq situations où l’IA atteint ses limites</a></li><li><a href="#ablauf">Une répartition du travail en quatre étapes</a></li><li><a href="#checkliste">Check-list : exigences envers un outil d’IA</a></li></ul></nav>
+<h2 id="kann">Ce que l’IA fait bien lors d’une mise à jour de stabilité</h2>
+<p>Une mise à jour de stabilité consiste en grande partie à reporter et à recouper des données. Ce sont des tâches aux règles claires – et c’est précisément là que l’IA est rapide et rigoureuse :</p>
+<ul><li><b>Lire et affecter les résultats :</b> extraire les résultats des rapports d’analyse au format PDF et les affecter au bon paramètre, au bon lot, à la bonne condition de stockage et au bon point de contrôle.</li><li><b>Compléter les tableaux :</b> ajouter les nouveaux points aux tableaux existants de la section 3.2.P.8.3 – en mode suivi des modifications dans Word, pour que chaque modification reste visible.</li><li><b>Sourcer chaque valeur :</b> consigner pour chaque valeur reportée le fichier et la page du rapport d’analyse. Chaque chiffre se vérifie en quelques secondes.</li><li><b>Vérifier les données existantes :</b> contrôler au passage les valeurs déjà présentes – par exemple des lignes décalées, des séries identiques pour des lots différents ou des critères d’acceptation divergents.</li><li><b>Signaler ce qui attire l’attention :</b> marquer les résultats hors des critères d’acceptation ou proches de la limite, et montrer les affirmations de la section 3.2.P.8.1 que les nouvelles données ne soutiennent plus.</li></ul>
+<div class="rbox"><b>Nouveau depuis novembre 2026 : la ligne directrice ICH Q1 consolidée</b><p>Le 17 novembre 2026, l’ICH a adopté la nouvelle ligne directrice Q1 « Stability Testing of Drug Substances and Drug Products ». Elle regroupe les anciennes lignes directrices sur la stabilité en un seul document. Les dates de mise en œuvre régionales ne sont pas encore fixées. Elle ne modifie pas la structure de la section 3.2.P.8 du CTD – la maintenance des tableaux reste la même tâche. Source : <a href="https://database.ich.org/sites/default/files/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf" target="_blank" rel="noopener">ICH Q1, Step 4 (PDF)</a></p></div>
+<h2 id="mensch">Qui fait quoi : l’IA et l’humain en un coup d’œil</h2>
+<p>La frontière ne passe pas entre « facile » et « difficile », mais entre reporter et évaluer. Ce qui découle sans ambiguïté des documents peut être confié à l’agent. Ce qui demande un jugement d’expert ou une décision réglementaire reste à l’équipe :</p>
+<div class="rtabw"><table class="rtab"><thead><tr><th>Tâche</th><th>Ce que fait l’IA</th><th>Ce que votre équipe vérifie et décide</th></tr></thead><tbody><tr><td>Résultats des rapports d’analyse</td><td>Reporte chaque valeur avec fichier et page</td><td>Vérifie les constats et les incertitudes signalées par rapport à l’original</td></tr><tr><td>En-tête des tableaux en 3.2.P.8.3</td><td>Ajoute les nouveaux points et lots</td><td>Confirme les lots, conditions de stockage et points de contrôle</td></tr><tr><td>Comparaison avec les critères d’acceptation</td><td>Signale les résultats hors limite ou proches de la limite</td><td>Évalue les résultats OOS et OOT – l’investigation a lieu dans le système qualité, pas dans le dossier</td></tr><tr><td>Données existantes</td><td>Détecte les lignes décalées, séries copiées et spécifications divergentes</td><td>Décide de ce qui est corrigé et si une variation est nécessaire</td></tr><tr><td>Résumé en 3.2.P.8.1</td><td>Montre les affirmations dépassées et propose un texte</td><td>Rédige la conclusion et évalue les tendances</td></tr><tr><td>Durée de conservation et conditions de stockage</td><td>Fournit les données complètes et sourcées</td><td>Décide de la durée de conservation, de l’évaluation statistique et de l’extrapolation</td></tr><tr><td>Arrondis et décimales</td><td>Reprend les valeurs telles que rapportées et signale les cas limites</td><td>Fixe la présentation selon la spécification</td></tr><tr><td>Validation</td><td>–</td><td>Valide la section. La responsabilité reste au titulaire de l’AMM</td></tr></tbody></table></div>
+<p>Cette répartition a un avantage pratique : l’équipe ne vérifie plus chaque chiffre un par un, mais se concentre sur les points où son jugement est nécessaire.</p>
+<h2 id="grenzen">Cinq situations où l’IA atteint ses limites</h2>
+<p>Même une bonne IA n’est fiable que dans la mesure où les documents qu’elle reçoit le sont. Il faut connaître ces cinq situations – et attendre de son outil qu’il les rende visibles au lieu de faire une hypothèse en silence.</p>
+<h3>1. Scans de mauvaise qualité et corrections manuscrites</h3><p>Des rapports scannés de faible qualité, des tampons sur des chiffres ou des valeurs corrigées à la main ne se lisent pas toujours sans ambiguïté.</p><p><b>Comment le repérer :</b> L’agent doit signaler ces valeurs comme incertaines. Votre équipe les vérifie par rapport à l’original – l’IA ne doit pas deviner.</p><h3>2. Des intitulés différents</h3><p>Le rapport indique « Assay », le dossier « Teneur » ; une impureté apparaît une fois sous son nom, une fois sous « Impurity A ». L’affectation est généralement claire, mais pas toujours.</p><p><b>Comment le repérer :</b> Le journal des modifications montre quel paramètre du rapport a été affecté à quelle ligne du dossier. Les affectations nouvelles ou inhabituelles méritent un coup d’œil.</p><h3>3. Unités et notations</h3><p>Pourcentage ou mg par comprimé, « &lt; LQ », « n.d. » ou « non détecté », virgule ou point décimal : les laboratoires ne rapportent pas de façon uniforme.</p><p><b>Comment le repérer :</b> Les valeurs doivent apparaître dans la notation de votre dossier. Tout écart par rapport à la présentation existante dans le même tableau est un signal de vérification.</p><h3>4. Plusieurs rapports pour le même point</h3><p>Un rapport a été révisé, un résultat recontrôlé ou un laboratoire a livré des résultats partiels plus tard. Le document lui-même n’indique pas toujours quel rapport fait foi.</p><p><b>Comment le repérer :</b> L’agent doit signaler les résultats en double au lieu d’en choisir un. Votre équipe décide quelle version est valide.</p><h3>5. Mises en page complexes</h3><p>Cellules fusionnées, tableaux sur plusieurs pages ou plusieurs lots dans une même colonne augmentent le risque qu’une valeur atterrisse dans la mauvaise ligne.</p><p><b>Comment le repérer :</b> Comparer l’en-tête du tableau et les intitulés de lignes avec le rapport révèle rapidement les décalages – c’est exactement ce que l’outil doit faire automatiquement.</p>
+<h2 id="ablauf">Une répartition du travail en quatre étapes</h2>
+<ol><li><b>Fournir les documents :</b> la section actuelle en document Word, dans sa dernière version soumise, et tous les nouveaux rapports d’analyse.</li><li><b>L’IA reporte et vérifie :</b> nouvelles valeurs en suivi des modifications, source pour chaque valeur, ainsi que les constats sur les données existantes.</li><li><b>L’équipe vérifie le journal des modifications :</b> d’abord les constats et les incertitudes signalées, puis les valeurs reportées selon la procédure définie dans votre SOP.</li><li><b>Évaluation d’expert et validation :</b> conclusions en 3.2.P.8.1, impact sur la durée de conservation ou la spécification, décision sur une éventuelle variation.</li></ol>
+<p>Retour d’expérience : dans un projet pilote portant sur 9 rapports d’analyse de 3 laboratoires, le report a pris environ 4 minutes au lieu d’environ 3 heures ; la vérification par l’équipe a ajouté une trentaine de minutes. Au passage, 10 constats sont apparus dans les données existantes, dont 2 critiques – des erreurs restées dans le dossier au fil des mises à jour précédentes.</p>
+<h2 id="checkliste">Check-list : exigences envers un outil d’IA</h2>
+<ul class="rchk"><li>Chaque valeur reportée est sourcée (fichier et page)</li><li>Les modifications apparaissent en suivi des modifications dans votre document Word – aucune modification silencieuse</li><li>Les valeurs incertaines sont signalées, pas devinées</li><li>Les constats sur les données existantes sont listés séparément</li><li>Sources, versions de documents et étapes de travail sont tracées (ALCOA+)</li><li>Vos données restent dans votre environnement et ne servent pas à entraîner des modèles d’IA</li><li>Aucune modification sans la validation de votre équipe</li></ul>
+<p>Les erreurs les plus fréquentes lors des mises à jour de stabilité – avec ou sans IA – sont présentées dans notre article <a href="/fr/guide/erreurs-donnees-stabilite/">Mettre à jour les données de stabilité en 3.2.P.8 : les 5 erreurs les plus fréquentes</a>.</p>
+<h2>Comment DossierPilot vous aide</h2>
+<p>DossierPilot fonctionne exactement selon cette répartition : l’agent reporte les valeurs directement dans votre document Word, avec suivi des modifications et source pour chaque valeur, et consigne les modifications, les constats et les points incertains dans un journal des modifications. Il fonctionne dans votre Microsoft&nbsp;365 – l’évaluation et la validation restent à votre équipe.</p>
+<div class="rcta">
+<h2 style="margin:0;font-size:24px;color:#FFFFFF">Testez la répartition du travail sur votre propre dossier</h2>
+<p>Nous mettons à jour une section 3.2.P.8.3 avec vos véritables rapports d’analyse – vous voyez ce que l’agent prend en charge et ce qu’il soumet à la vérification de votre équipe.</p>
+<div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="rbtn" href="https://bookings.cloud.microsoft/book/DossierPilotaiKostenlosesErstgesprch@Landau4Consulting.de/?ismsaljsauthenabled" target="_blank" rel="noopener" style="background:#2EC4B6;color:#0D1B2A">Demander une démo</a><a class="rbtn" href="/fr/donnees-stabilite/" style="background:transparent;border:1px solid #5A6B7B;color:#FFFFFF">Fonctionnement de la mise à jour de stabilité</a></div>
+</div>
+<h2>Questions fréquentes</h2>
+<h3>Peut-on utiliser l’IA pour les textes d’un dossier d’AMM ?</h3><p>Aucune règle n’interdit d’utiliser des outils pour préparer les textes du dossier. L’essentiel est que le titulaire de l’AMM reste responsable du contenu, que le résultat soit vérifié par des experts et que l’origine de chaque valeur soit traçable. Dans son document de réflexion sur l’IA dans le cycle de vie des médicaments, l’EMA insiste sur un usage fondé sur les risques et sous responsabilité humaine.</p><h3>L’IA remplace-t-elle la vérification par l’équipe RA ?</h3><p>Non. Elle remplace la ressaisie et le recoupement ligne par ligne. La vérification devient plus ciblée : votre équipe voit quelles valeurs ont été modifiées, d’où elles proviennent et où l’agent a détecté des anomalies.</p><h3>Que change la nouvelle ICH Q1 pour la mise à jour de la section 3.2.P.8.3 ?</h3><p>La ligne directrice adoptée en novembre 2026 reformule les exigences relatives aux études de stabilité. La structure de la section 3.2.P.8 du CTD reste la même. La date d’application dans l’UE n’est pas encore fixée – revoyez vos protocoles de stabilité dès que les dates de mise en œuvre seront connues.</p>
+<div class="rbox" style="margin-top:40px"><b>À lire aussi</b><p><a href="/fr/guide/variations-module-3/">Variations de type IA, IB et II : ce qui change dans le Module 3 →</a></p></div>
+<aside aria-label="À propos de l'autrice" style="margin:48px 0 0;padding:22px;border-radius:14px;border:1px solid #E3E8EE;display:flex;gap:18px;align-items:center">
+<img src="/ratgeber/nicole-schmierl.jpg" alt="Nicole Schmierl" width="88" height="88" style="width:88px;height:88px;border-radius:50%;object-fit:cover;flex:0 0 88px">
+<div><p style="margin:0;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0B6E6E">À propos de l'autrice</p>
+<p style="margin:4px 0 0;font-size:18px!important;font-weight:700;color:#0D1B2A">Nicole Schmierl</p>
+<p style="margin:2px 0 0;font-size:15.5px!important;color:#4A5A6A">Sales &amp; Business Development chez <a href="https://l4c.ai">Landau4Consulting GmbH</a>, l'entreprise qui développe DossierPilot.</p></div>
+</aside>
+</article>
+</main>
+<footer style="background: #0D1B2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #A9B6C3">
+<span>DossierPilot – un produit de Landau4Consulting GmbH · Grünwald (Allemagne) · Partenaire Microsoft</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr.html" style="color: #A9B6C3">Accueil</a><a href="/fr/guide/" style="color: #A9B6C3">Guide</a><a href="https://l4c.ai" style="color: #A9B6C3">l4c.ai</a><a href="/impressum.html" style="color: #A9B6C3">Mentions légales</a><a href="/datenschutz.html" style="color: #A9B6C3">Confidentialité</a><a href="#" onclick="dpShowConsent();return false;" style="color: #A9B6C3">Paramètres des cookies</a></span>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 22px;font-size:14px;color:#A9B6C3">Contact: <a href="tel:+4989693141100" style="color:#FFFFFF;text-decoration:none">+49 89 693 141 100</a> · <a href="mailto:info@landau4consulting.de" style="color:#FFFFFF;text-decoration:none">info@landau4consulting.de</a></div>
+</footer>
+<!-- Cookie-/Tracking-Einwilligung -->
+<div id="dp-consent" role="dialog" aria-live="polite" aria-label="Paramètres des cookies" style="display:none;position:fixed;left:16px;bottom:16px;max-width:420px;z-index:10000;background:#0D1B2A;color:#FFFFFF;border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;line-height:1.5;">
+<p style="margin:0 0 14px;color:#FFFFFF;">Nous souhaitons mesurer si les visiteurs nous trouvent via nos annonces dans ChatGPT. Avec votre consentement, nous utilisons pour cela le pixel de mesure d’OpenAI. Plus d’informations dans notre <a href="/datenschutz.html" style="color:#2EC4B6;">politique de confidentialité</a>.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+<button type="button" onclick="dpConsentChoice('granted')" style="background:#2EC4B6;color:#0D1B2A;border:0;border-radius:6px;padding:10px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700;">Accepter</button>
+<button type="button" onclick="dpConsentChoice('denied')" style="background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:10px 18px;cursor:pointer;font:inherit;font-weight:600;">Refuser</button>
+</div>
+</div>
+<script>
+function dpShowConsent() { var el = document.getElementById('dp-consent'); if (el) el.style.display = 'block'; }
+function dpConsentChoice(v) {
+  if (window.dpConsent) window.dpConsent.set(v);
+  var el = document.getElementById('dp-consent'); if (el) el.style.display = 'none';
+  if (v === 'denied') { try { if (window.oaiq) location.reload(); } catch (e) {} }
+}
+(function () { if (!window.dpConsent || !window.dpConsent.get()) dpShowConsent(); })();
+</script>
+</body>
+</html>
